@@ -2,7 +2,7 @@
 
 A more girly-looking OSRS, just for fun.
 
-Pastel textures, detailed armour and weapons, and a matching interface, made by **Eeve**.
+Pastel textures, detailed armour and weapons, and a matching interface, made by **Siss**.
 
 Kawaii gives buildings, creatures, gear and boss rooms a softer look, with rose, lavender, mint, pearl and plum surfaces. It includes its own renderer based on 117 HD.
 
@@ -56,7 +56,7 @@ Build instructions and artwork tools are in [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## Credits and license
 
-Founded and created by **Eeve**.
+Founded and created by **Siss**.
 
 Built on [RuneLite](https://runelite.net/) and [117 HD](https://github.com/117HD/RLHD).
 

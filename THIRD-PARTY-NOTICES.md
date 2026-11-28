@@ -2,7 +2,7 @@
 
 ## Kawaii
 
-Kawaii was founded and created by Eeve. The root [BSD 2-Clause license](LICENSE) applies to Kawaii code and contributions to the extent their authors own the relevant rights. The previous [MIT notice](LICENSES/Kawaii-MIT-legacy.txt) is retained for code previously supplied under those terms.
+Kawaii was founded and created by Siss. The root [BSD 2-Clause license](LICENSE) applies to Kawaii code and contributions to the extent their authors own the relevant rights. The previous [MIT notice](LICENSES/Kawaii-MIT-legacy.txt) is retained for code previously supplied under those terms.
 
 ## 117 HD and RuneLite
 

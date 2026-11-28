@@ -38,8 +38,8 @@ def main():
         sys.exit('Files exceed the GitHub per-file limit: ' + ', '.join(oversized))
     subprocess.run(['git', 'init', '--initial-branch=main', '--quiet'], cwd=target, check=True)
     # Avoid inheriting a private name/email; supply the verified account at commit time.
-    subprocess.run(['git', 'config', '--local', 'user.name', 'Eeve'], cwd=target, check=True)
-    subprocess.run(['git', 'config', '--local', 'user.email', 'eeve@localhost'], cwd=target, check=True)
+    subprocess.run(['git', 'config', '--local', 'user.name', 'Siss'], cwd=target, check=True)
+    subprocess.run(['git', 'config', '--local', 'user.email', 'siss@localhost'], cwd=target, check=True)
     subprocess.run(['git', '-c', 'core.autocrlf=false', 'add', '--all'], cwd=target, check=True)
     subprocess.run(['git', 'update-index', '--chmod=+x', 'gradlew'], cwd=target, check=True)
     print('Prepared build/github-standalone with staged source files. No commit, remote or upload was created.')
