@@ -1,0 +1,194 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    maven {
+        url = 'https://repo.runelite.net'
+        content { includeGroupByRegex('net\\.runelite.*') }
+    }
+    mavenCentral()
+}
+
+evaluationDependsOn(':hd-integration')
+
+def runeLiteVersion = '1.13.8'
+
+// Offline asset inspection tools are isolated from both the plugin and its launcher.
+sourceSets { assetTools; packTools }
+
+group = 'com.kawaii'
+version = '0.18.0'
+
+dependencies {
+    compileOnly project(':hd-integration')
+    packToolsImplementation project(':hd-integration')
+    packToolsImplementation "net.runelite:client:${runeLiteVersion}"
+    testImplementation sourceSets.packTools.output
+    testImplementation project(':hd-integration')
+    compileOnly "net.runelite:client:${runeLiteVersion}"
+    testImplementation "net.runelite:client:${runeLiteVersion}"
+    testImplementation "net.runelite:jshell:${runeLiteVersion}"
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.mockito:mockito-core:3.1.0'
+    assetToolsImplementation 'net.runelite:cache:1.13.8'
+    assetToolsImplementation 'com.google.code.gson:gson:2.8.5'
+}
+
+tasks.register('auditGoblins', JavaExec) {
+    classpath = sourceSets.assetTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiNpcAudit'
+    args project.findProperty('gameCache') ?: '../.kawaii-tools/game-cache',
+        layout.buildDirectory.file('goblin-audit.json').get().asFile.absolutePath
+}
+
+tasks.register('auditCreatures', JavaExec) {
+    classpath = sourceSets.assetTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiCreatureAudit'
+    args project.findProperty('gameCache') ?: '../.kawaii-tools/game-cache',
+        layout.buildDirectory.file('creature-audit.json').get().asFile.absolutePath
+}
+
+tasks.register('auditMaggot', JavaExec) {
+    classpath = sourceSets.assetTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiMaggotAudit'
+    args project.findProperty('gameCache') ?: '../.kawaii-tools/game-cache'
+}
+
+tasks.register('auditBestiary', JavaExec) {
+    classpath = sourceSets.assetTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiBestiaryAudit'
+    args project.findProperty('gameCache') ?: '../.kawaii-tools/game-cache'
+}
+
+tasks.register('auditEquipment', JavaExec) {
+    classpath = sourceSets.assetTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiEquipmentAudit'
+    args project.findProperty('gameCache') ?: '../.kawaii-tools/game-cache',
+        layout.buildDirectory.file('equipment-audit.json').get().asFile.absolutePath
+}
+
+tasks.register('auditInterfaces', JavaExec) {
+    classpath = sourceSets.assetTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiInterfaceAudit'
+    args '../.kawaii-tools/game-cache'
+}
+
+tasks.register('compileGear', JavaExec) {
+    classpath = sourceSets.assetTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiGearCompiler'
+    args project.findProperty('gameCache') ?: '../.kawaii-tools/game-cache'
+    if (project.hasProperty('inspectGear')) args '--inspect'
+    if (project.hasProperty('previewGear')) args '--preview'
+}
+
+tasks.register('auditCapeBook', JavaExec) {
+    classpath = sourceSets.assetTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiCapeBookAudit'
+    args project.findProperty('gameCache') ?: '../.kawaii-tools/game-cache'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release.set(11)
+}
+
+tasks.register('run', JavaExec) {
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiLauncher'
+    jvmArgs '-ea'
+    args '--developer-mode'
+}
+
+// Launch the distributable, excluding the development renderer JAR and main classes.
+tasks.register('smokePackaged', JavaExec) {
+    dependsOn jar, testClasses
+    classpath = files(tasks.jar.archiveFile, sourceSets.test.output) +
+        configurations.testRuntimeClasspath.filter { !it.name.startsWith('hd-integration-') }
+    mainClass = 'com.kawaii.KawaiiPackagedSmoke'
+    jvmArgs '-ea'
+    maxHeapSize = '2g'
+    systemProperty 'user.home', layout.buildDirectory.dir('smoke-home').get().asFile.absolutePath
+    doFirst { layout.buildDirectory.dir('smoke-home').get().asFile.mkdirs() }
+}
+
+tasks.register('prepareHdPack', JavaExec) {
+    dependsOn ':hd-integration:jar'
+    classpath = sourceSets.packTools.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiHdPack'
+    inputs.dir('art/hd')
+    inputs.file(project(':hd-integration').tasks.named('jar').flatMap { it.archiveFile })
+    outputs.dir(layout.buildDirectory.dir('bundled-pack'))
+    systemProperty 'logback.configurationFile', file('tools/logback-tools.xml').absolutePath
+    systemProperty 'kawaii.artDir', file('art/hd').absolutePath
+    systemProperty 'kawaii.packDir', layout.buildDirectory.dir('hd-pack').get().asFile.absolutePath
+    maxHeapSize = '2g'
+    doFirst {
+        systemProperty 'kawaii.hdJar', project(':hd-integration').tasks.jar.archiveFile.get().asFile.absolutePath
+    }
+    doLast {
+        def prepared = file(layout.buildDirectory.file('hd-pack/last-pack.txt').get().asFile.text.trim())
+        project.sync { spec ->
+            spec.from(prepared)
+            spec.into(layout.buildDirectory.dir('bundled-pack/com/kawaii/hd/scene'))
+            spec.include 'textures/**', 'materials.json', 'model_overrides.json',
+                'tile_overrides.json', 'ground_materials.json', 'player-equipment.json'
+        }
+    }
+}
+
+processResources {
+    dependsOn prepareHdPack, ':hd-integration:classes'
+    from(layout.buildDirectory.dir('bundled-pack'))
+    from('icon.png') { into 'com/kawaii/hd'; rename { 'logo.png' } }
+    // Plugin Hub packages main.output directly, so the embedded engine belongs here too.
+    from(project(':hd-integration').sourceSets.main.output) {
+        exclude 'rs117/**', 'com/kawaii/hd/scene/textures/**', 'com/kawaii/hd/logo.png'
+        exclude 'com/kawaii/hd/scene/materials.json', 'com/kawaii/hd/scene/model_overrides.json'
+        exclude 'com/kawaii/hd/scene/tile_overrides.json', 'com/kawaii/hd/scene/ground_materials.json'
+    }
+    from('LICENSE') { into 'META-INF/licenses/kawaii' }
+    from('LICENSES') { into 'META-INF/licenses/kawaii' }
+    from('hd-integration/LICENSE') { into 'META-INF/licenses/117hd' }
+    from('THIRD-PARTY-NOTICES.md') { into 'META-INF' }
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+
+jar {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+
+tasks.register('preview', JavaExec) {
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiUiPreview'
+    args layout.buildDirectory.file('previews/kawaii.png').get().asFile.absolutePath
+    jvmArgs '-Djava.awt.headless=true'
+}
+
+tasks.register('previewPack', JavaExec) {
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.kawaii.KawaiiPackPreview'
+    args layout.buildDirectory.file('previews/textures.html').get().asFile.absolutePath
+}
+
+test {
+    inputs.dir('art/hd')
+    inputs.dir('hd-integration/src/main/resources/com/kawaii/hd/scene')
+    maxHeapSize = '2g'
+    systemProperty 'java.awt.headless', 'true'
+    systemProperty 'logback.configurationFile', file('tools/logback-tools.xml').absolutePath
+}
+
+project(':hd-integration') {
+    // The Hub init script creates these on every project; only the root publishes an artifact.
+    tasks.matching { it.name in ['runelitePluginHubPackage', 'runelitePluginHubManifest'] }.configureEach {
+        enabled = false
+    }
+    tasks.named('test') {
+        inputs.file(rootProject.file('art/hd/player-equipment.json'))
+        maxHeapSize = '2g'
+        systemProperty 'logback.configurationFile', rootProject.file('tools/logback-tools.xml').absolutePath
+    }
+}

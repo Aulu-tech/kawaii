@@ -1,0 +1,302 @@
+[
+  {
+    "family": "Zaros capes",
+    "pattern": "^(Ancient cloak|Imbued ancient (max )?cape( \\(.*\\))?)$",
+    "style": "cloth"
+  },
+  {
+    "family": "Offhands: Tome of Fire",
+    "pattern": "^Tome of Fire( \\(empty\\))?$",
+    "style": "leather"
+  },
+  {
+    "family": "Barrows cloth",
+    "pattern": "^Ahrim's (hood|robetop|robeskirt)( [0-9]+)?$",
+    "style": "cloth"
+  },
+  {
+    "family": "Barrows leather",
+    "pattern": "^Karil's (coif|leathertop|leatherskirt)( [0-9]+)?$",
+    "style": "leather"
+  },
+  {
+    "family": "Barrows plate",
+    "pattern": "^(Dharok's (helm|platebody|platelegs)|Guthan's (helm|platebody|chainskirt)|Torag's (helm|platebody|platelegs)|Verac's (helm|brassard|plateskirt))( [0-9]+)?$",
+    "style": "metal"
+  },
+  {
+    "family": "Crystal",
+    "pattern": "^Crystal (helm|body|legs)( \\(inactive\\))?$",
+    "style": "crystal"
+  },
+  {
+    "family": "Void",
+    "pattern": "^(Elite void (top|robe)|Void (knight (top|robe|gloves)|mage helm|melee helm|ranger helm))($| \\()",
+    "style": "cloth"
+  },
+  {
+    "family": "Metal armour",
+    "pattern": "^(Bronze|Iron|Steel|Black|Mithril|Adamant|Rune|Dragon) (full helm|med helm|platebody|chainbody|platelegs|plateskirt|kiteshield|sq shield|boots)($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "God rune",
+    "pattern": "^(Saradomin|Guthix|Zamorak|Ancient|Armadyl|Bandos) (full helm|platebody|platelegs|plateskirt|kiteshield)$",
+    "style": "metal"
+  },
+  {
+    "family": "Dragonhide",
+    "pattern": "^(Green|Blue|Red|Black) d'hide (body|chaps|vambraces|shield)($| \\()",
+    "style": "leather"
+  },
+  {
+    "family": "Blessed dragonhide",
+    "pattern": "^(Saradomin|Guthix|Zamorak|Ancient|Armadyl|Bandos) (coif|chaps|bracers|d'hide (body|boots|shield))$",
+    "style": "leather"
+  },
+  {
+    "family": "Early ranged",
+    "pattern": "^(Leather (body|chaps|cowl|vambraces|gloves|boots)|Hardleather body|Studded (body|chaps)|Snakeskin (body|chaps|bandana|vambraces|boots|shield))($| \\()",
+    "style": "leather"
+  },
+  {
+    "family": "Mystic",
+    "pattern": "^Mystic (hat|robe top|robe bottom|gloves|boots)($| \\()",
+    "style": "cloth"
+  },
+  {
+    "family": "Infinity",
+    "pattern": "^(Light infinity|Dark infinity|Infinity) (hat|top|bottoms|gloves|boots)$",
+    "style": "cloth"
+  },
+  {
+    "family": "Bark armour",
+    "pattern": "^(Splitbark|Swampbark|Bloodbark) (helm|body|legs|gauntlets|boots)$",
+    "style": "leather"
+  },
+  {
+    "family": "Mage robes",
+    "pattern": "^(Dagon'hai (hat|robe top|robe bottom)|Elder chaos (hood|top|robe)|Virtus (mask|robe top|robe bottom)|Lunar (helm|torso|legs|gloves|boots)|Wizard (hat|robe)|Blue wizard (hat|robe)|Zamorak monk (top|bottom))($| \\()",
+    "style": "cloth"
+  },
+  {
+    "family": "Bandos and Armadyl",
+    "pattern": "^(Bandos (chestplate|tassets|boots)|Armadyl (helmet|chestplate|chainskirt))($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Torva",
+    "pattern": "^(Blood torva|Torva) (full helm|platebody|platelegs)($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Masori",
+    "pattern": "^Masori (mask|body|chaps)($| \\()",
+    "style": "leather"
+  },
+  {
+    "family": "Ancestral",
+    "pattern": "^(Twisted ancestral|Ancestral) (hat|robe top|robe bottom)($| \\()",
+    "style": "cloth"
+  },
+  {
+    "family": "Graceful",
+    "pattern": "^Graceful (hood|cape|top|legs|gloves|boots)($| \\()",
+    "style": "cloth"
+  },
+  {
+    "family": "Slayer",
+    "pattern": "^(.* )?[Ss]layer helmet( \\(i\\))?$",
+    "style": "metal"
+  },
+  {
+    "family": "Melee staples",
+    "pattern": "^(Fighter torso|Helm of Neitiznot|Neitiznot faceguard|Berserker helm|Warrior helm|Dragon defender|Avernic defender)($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Obsidian",
+    "pattern": "^Obsidian (helmet|platebody|platelegs)$",
+    "style": "metal"
+  },
+  {
+    "family": "Prayer armour",
+    "pattern": "^(Proselyte (sallet|hauberk|cuisse|tasset)|Initiate (sallet|hauberk|cuisse))$",
+    "style": "metal"
+  },
+  {
+    "family": "Justiciar",
+    "pattern": "^Justiciar (faceguard|chestguard|legguards)$",
+    "style": "metal"
+  },
+  {
+    "family": "Inquisitor",
+    "pattern": "^Inquisitor's (great helm|hauberk|plateskirt)$",
+    "style": "metal"
+  },
+  {
+    "family": "Blood Moon",
+    "pattern": "^Blood Moon (helm|chestplate|tassets)($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Blue Moon",
+    "pattern": "^Blue Moon (helm|chestplate|tassets)($| \\()",
+    "style": "cloth"
+  },
+  {
+    "family": "Eclipse Moon",
+    "pattern": "^Eclipse Moon (helm|chestplate|tassets)($| \\()",
+    "style": "leather"
+  },
+  {
+    "family": "Oathplate",
+    "pattern": "^Oathplate (helm|chest|legs)$",
+    "style": "metal"
+  },
+  {
+    "family": "Boots and gloves",
+    "pattern": "^(Primordial boots|Pegasian boots|Eternal boots|Ranger boots|Wizard boots|Holy sandals|Devout boots|Guardian boots|Echo boots|Barrows gloves|Ferocious gloves|Ranger gloves|Regen bracelet|Spiked manacles)$",
+    "style": "leather"
+  },
+  {
+    "family": "Rogue",
+    "pattern": "^Rogue (mask|top|trousers|gloves|boots)$",
+    "style": "leather"
+  },
+  {
+    "family": "Prospector",
+    "pattern": "^(Golden prospector|Prospector) (helmet|jacket|legs|boots)$",
+    "style": "cloth"
+  },
+  {
+    "family": "Angler",
+    "pattern": "^(Spirit angler|Angler) (hat|top|waders|boots)$",
+    "style": "cloth"
+  },
+  {
+    "family": "Lumberjack",
+    "pattern": "^Lumberjack (hat|top|legs|boots)$",
+    "style": "cloth"
+  },
+  {
+    "family": "Farmer",
+    "pattern": "^Farmer's (strawhat|jacket|shirt|boro trousers|boots)$",
+    "style": "cloth"
+  },
+  {
+    "family": "Weapons: metal",
+    "pattern": "^(Bronze|Iron|Steel|Black|White|Mithril|Adamant|Rune|Dragon) (sword|longsword|scimitar|dagger|mace|battleaxe|warhammer|2h sword|spear|hasta|halberd|claws)($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Weapons: godswords",
+    "pattern": "^(Corrupted )?(Armadyl|Bandos|Saradomin|Zamorak|Ancient) godsword($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Weapons: abyssal",
+    "pattern": "^Abyssal (whip|tentacle|dagger|bludgeon)($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Weapons: raid melee",
+    "pattern": "^(Ghrazi rapier|Osmumten's fang|Scythe of Vitur|Holy scythe of Vitur|Sanguine scythe of Vitur|Soulreaper axe|Inquisitor's mace|Noxious halberd)($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Weapons: special melee",
+    "pattern": "^(Arclight|Darklight|Silverlight|Emberlight|Burning claws|Dragon hunter lance|Zamorakian spear|Zamorakian hasta|Saradomin sword|Saradomin's blessed sword|Saradomin's blessed sword|Blessed saradomin sword|Granite maul|Leaf-bladed sword|Leaf-bladed battleaxe|Leaf-bladed spear|Dual macuahuitl|Blue Moon spear|Toktz-xil-ak|Toktz-xil-ek|Tzhaar-ket-om|Tzhaar-ket-em|Viggora's chainmace|Ursine chainmace)($| \\()",
+    "style": "metal"
+  },
+  {
+    "family": "Weapons: Barrows",
+    "pattern": "^(Ahrim's staff|Dharok's greataxe|Guthan's warspear|Torag's hammers|Verac's flail|Karil's crossbow)( [0-9]+)?$",
+    "style": "metal"
+  },
+  {
+    "family": "Weapons: crystal",
+    "pattern": "^(Bow of Faerdhinen|Blade of saeldor|Crystal bow|Crystal halberd|Corrupted bow|Corrupted halberd)(($| \\()| [0-9]+/10$| full$| new$)",
+    "style": "crystal"
+  },
+  {
+    "family": "Weapons: bows",
+    "pattern": "^((Oak |Willow |Maple |Yew |Magic |Dark |3rd age |Twisted |Venator |Craw's |Webweaver |Seercull|Rain bow)(shortbow|longbow|bow)?|Shortbow|Longbow|Ogre bow|Comp ogre bow|Toxic blowpipe|Eclipse atlatl)($| \\()",
+    "style": "leather"
+  },
+  {
+    "family": "Weapons: crossbows",
+    "pattern": "^((Bronze|Iron|Steel|Mithril|Adamant|Rune|Dragon|Dragon hunter|Armadyl|Zaryte|Dorgeshuun|Hunters'|Hunter's sunlight) crossbow|Crossbow)($| \\()",
+    "style": "leather"
+  },
+  {
+    "family": "Weapons: magic",
+    "pattern": "^(Trident of the (Seas|Swamp)|Sanguinesti staff|Holy sanguinesti staff|Tumeken's shadow|Kodai wand|Master wand|Beginner wand|Apprentice wand|Teacher wand|Ancient staff|Ancient sceptre|Blood ancient sceptre|Ice ancient sceptre|Smoke ancient sceptre|Shadow ancient sceptre|Nightmare staff|Harmonised nightmare staff|Eldritch nightmare staff|Volatile nightmare staff|Toxic staff of the dead|Staff of the dead|Staff of light|Staff of balance|Dragon hunter wand|Thammaron's sceptre|Accursed sceptre)($| \\()",
+    "style": "cloth"
+  },
+  {
+    "family": "Weapons: elemental staves",
+    "pattern": "^(Staff|Magic staff|Staff of (air|water|earth|fire)|((Mystic )?(Air|Water|Earth|Fire|Lava|Mud|Steam|Smoke|Dust|Mist) (staff|battlestaff))|Battlestaff|Iban's staff|Slayer's staff|Saradomin staff|Guthix staff|Zamorak staff)($| \\()",
+    "style": "cloth"
+  },
+  {
+    "pattern": "^(Attack|Strength|Defence|Ranging|Prayer|Magic|Runecraft|Construction|Hitpoints|Agility|Herblore|Thieving|Crafting|Fletching|Slayer|Hunter|Mining|Smithing|Fishing|Cooking|Firemaking|Woodcutting|Woodcut\\.|Farming|Sailing|Music|Quest point|Achievement diary|Max) cape(\\(t\\)| \\(.*\\))?$",
+    "family": "Capes: skill and achievement",
+    "style": "cloth"
+  },
+  {
+    "pattern": "^((Imbued )?(Saradomin|Guthix|Zamorak)( max)? cape|Mythical( max)? cape|Obsidian cape|Soul cape|Ardougne cloak [1-4]|Ava.s (accumulator|attractor|assembler)|Masori assembler|Dizana.s quiver)( \\(.*\\))?$",
+    "family": "Capes: gods and combat",
+    "style": "cloth"
+  },
+  {
+    "pattern": "^(Tome of (water|earth)|Mage.s book|Holy book|Unholy book|Book of (balance|darkness|law|war)|Necromancy book)( \\(.*\\))?$",
+    "family": "Offhands: magic books",
+    "style": "cloth"
+  },
+  {
+    "pattern": "^((Blessed |Arcane |Spectral |Elysian )?Spirit shield|Dragonfire shield|Dragonfire ward|Ancient wyvern shield|Anti-dragon shield|Elidinis. ward|Malediction ward|Odium ward|Dinh.s (blazing )?bulwark)( \\(.*\\))?$",
+    "family": "Offhands: spirit and dragon",
+    "style": "metal"
+  },
+  {
+    "pattern": "^((Bronze|Iron|Steel|Black|Mithril|Adamant|Rune) defender|Ghommal.s avernic defender [56])(\\(.*\\)| \\(.*\\))?$",
+    "family": "Offhands: defenders",
+    "style": "metal"
+  },
+  {
+    "pattern": "^(Mirror shield|Elemental shield|Mind shield|Granite shield|Toktz-ket-xil|Falador shield [1-4]|V.s shield|Neitiznot shield|Hard leather shield|Oak shield|Willow shield|Maple shield|Yew shield|Magic shield|Redwood shield)$",
+    "family": "Offhands: utility",
+    "style": "leather"
+  },
+  {
+    "pattern": "^(3rd age (full helmet|platebody|platelegs|plateskirt|kiteshield|range coif|range top|range legs|vambraces|mage hat|robe top|robe|amulet|cloak|druidic robe top|druidic robe bottoms|druidic cloak|druidic staff|longsword|wand)|Gilded (full helm|platebody|platelegs|plateskirt|kiteshield|sq shield|med helm|chainbody|boots|scimitar|2h sword))$",
+    "family": "Third age and gilded",
+    "style": "metal"
+  },
+  {
+    "pattern": "^(Bronze|Iron|Steel|Black|Mithril|Adamant|Rune|Dragon|Crystal|Infernal|Gilded|3rd age) (axe|felling axe|pickaxe|harpoon)( \\(.*\\))?$",
+    "family": "Weapons: skilling tools",
+    "style": "metal"
+  },
+  {
+    "pattern": "^((Light|Heavy) ballista|Tonalztics of Ralos|Zombie axe|Excalibur|Ancient mace|Brine sabre|Granite hammer|Colossal blade|Barronite mace|Hill giant club|Sulphur blades|Dual macuahuitl|Dharok.s greataxe)( \\(.*\\))?$",
+    "family": "Weapons: ballista and thrown",
+    "style": "metal"
+  },
+  {
+    "pattern": "^((Corrupted )?(Vesta.s|Statius.s|Morrigan.s|Zuriel.s) .+|Sanguine torva (full helm|platebody|platelegs))( \\(.*\\))?$",
+    "family": "Armour: wilderness",
+    "style": "metal"
+  },
+  {
+    "pattern": "^(Mixed hide (cape|top|legs|boots)|Frog-leather (body|chaps|boots)|Spined (helm|body|chaps|boots|gloves)|Rock-shell (helm|plate|legs|boots|gloves)|Skeletal (helm|top|bottoms|boots|gloves)|Yak-hide armour|Fremennik (helm|shield)|White (full helm|med helm|platebody|platelegs|plateskirt|chainbody|kiteshield|sq shield|boots|gloves))( \\(.*\\))?$",
+    "family": "Armour: utility and ranged",
+    "style": "leather"
+  },
+  {
+    "family": "Avernic treads",
+    "pattern": "^Avernic treads( \\(.*\\))?$",
+    "style": "metal"
+  }
+]

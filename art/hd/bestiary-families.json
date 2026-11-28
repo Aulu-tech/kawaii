@@ -1,0 +1,174 @@
+[
+  {
+    "family": "Dragons",
+    "pattern": "(Baby )?(Green|Blue|Red|Black|Bronze|Iron|Steel|Mithril|Adamant|Rune|Lava) dragon|Brutal (green|blue|red|black) dragon",
+    "previewId": 941
+  },
+  {
+    "family": "Demons",
+    "pattern": "(Lesser|Greater|Black|Abyssal) demon|Hellhound",
+    "previewId": 2048
+  },
+  {
+    "family": "Giants",
+    "pattern": "(Hill|Moss|Fire|Ice) giant|Cyclops",
+    "previewId": 2098
+  },
+  {
+    "family": "Undead",
+    "pattern": "Skeleton|Zombie|Ankou",
+    "previewId": 70
+  },
+  {
+    "family": "Slayer beasts",
+    "pattern": "Gargoyle|Nechryael|Greater Nechryael|Dust devil|Bloodveld|Mutated Bloodveld|Kurask|Turoth|Basilisk|Basilisk Knight|Aberrant spectre|Deviant spectre|Dark beast|Cave horror",
+    "previewId": 412
+  },
+  {
+    "family": "King Black Dragon",
+    "pattern": "King Black Dragon",
+    "previewId": 239
+  },
+  {
+    "family": "Vorkath",
+    "pattern": "Vorkath",
+    "previewId": 8061
+  },
+  {
+    "family": "Zulrah",
+    "pattern": "Zulrah",
+    "previewId": 2042
+  },
+  {
+    "family": "Cerberus",
+    "pattern": "Cerberus",
+    "previewId": 5862
+  },
+  {
+    "family": "Kraken",
+    "pattern": "Kraken",
+    "previewId": 494
+  },
+  {
+    "family": "God Wars",
+    "pattern": "General Graardor|Commander Zilyana|Kree'arra|K'ril Tsutsaroth|Sergeant Strongstack|Sergeant Steelwill|Sergeant Grimspike|Starlight|Growler|Bree|Wingman Skree|Flockleader Geerin|Flight Kilisa|Tstanon Karlak|Zakl'n Gritch|Balfrug Kreeyath",
+    "previewId": 2215
+  },
+  {
+    "family": "Wilderness bosses",
+    "pattern": "Callisto|Artio|Venenatis|Spindel|Vet'ion|Calvar'ion|Chaos Elemental|Scorpia",
+    "previewId": 6609
+  },
+  {
+    "family": "Alchemical Hydra",
+    "pattern": "Alchemical Hydra",
+    "previewId": 8615
+  },
+  {
+    "family": "Giant bosses",
+    "pattern": "Obor|Bryophyta",
+    "previewId": 7416
+  },
+  {
+    "family": "Sarachnis",
+    "pattern": "Sarachnis",
+    "previewId": 8713
+  },
+  {
+    "family": "Hespori",
+    "pattern": "Hespori",
+    "previewId": 8583
+  },
+  {
+    "family": "Scurrius",
+    "pattern": "Scurrius",
+    "previewId": 7221
+  },
+  {
+    "family": "Araxxor",
+    "pattern": "Araxxor",
+    "previewId": 13668,
+    "retainedColors": [
+      19922,
+      20288,
+      26262,
+      26392,
+      26398,
+      26535,
+      26537,
+      26545,
+      26570,
+      26892,
+      26896,
+      33116
+    ]
+  },
+  {
+    "family": "Phantom Muspah",
+    "pattern": "Phantom Muspah",
+    "previewId": 12077
+  },
+  {
+    "family": "Kalphite Queen",
+    "pattern": "Kalphite Queen",
+    "previewId": 963
+  },
+  {
+    "family": "Bankers",
+    "pattern": "Banker",
+    "previewId": 1633
+  },
+  {
+    "family": "Grand Exchange staff",
+    "pattern": "Grand Exchange clerk|Grand Exchange tutor|Hofuthand.*|Bob Barter.*|Murky Matt.*|Relobo Blinyo.*|Farid Morrisane.*",
+    "previewId": 2148
+  },
+  {
+    "family": "Town merchants",
+    "pattern": "Shop ?keeper|Shop assistant|Trader|Merchant|Bartender|Innkeeper|Baker|Tea seller|Farmer|Fisherman",
+    "human": true,
+    "previewId": 687
+  },
+  {
+    "family": "Town guards",
+    "pattern": "Guard|Warrior|Knight|Paladin",
+    "human": true,
+    "previewId": 397
+  },
+  {
+    "family": "Temple folk",
+    "pattern": "Monk|Priest|Druid|Wizard|Dark wizard",
+    "human": true,
+    "previewId": 510
+  },
+  {
+    "family": "Royal Titans fire",
+    "gamevals": [
+      "RT_FIRE_QUEEN",
+      "RT_FIRE_QUEEN_INACTIVE",
+      "RT_SUMMON_ELEMENTAL_FIRE",
+      "RTBRANDA_PET",
+      "POH_RTBRANDA_PET"
+    ],
+    "previewId": 12596,
+    "retainTranslucent": true
+  },
+  {
+    "family": "Royal Titans ice",
+    "gamevals": [
+      "RT_ICE_KING",
+      "RT_ICE_KING_INACTIVE",
+      "RT_SUMMON_ELEMENTAL_ICE",
+      "RTELDRIC_PET",
+      "POH_RTELDRIC_PET"
+    ],
+    "previewId": 14147,
+    "retainTranslucent": false
+  },
+  {
+    "family": "Frozen guardians",
+    "pattern": "Ice warrior|Skeletal wyvern",
+    "previewId": 465,
+    "retainTranslucent": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "mode": "Built-in image_gen (no CLI fallback)",
+  "date": "2026-11-16",
+  "assets": [
+    {
+      "file": "maggot-lilac-membrane.png",
+      "prompt": "Use case: stylized-concept. Original production seamless square 1024x1024 albedo texture for Kawaii RuneScape overhaul, cute hand-painted storybook art. Flat orthographic material swatch filling all pixels edge to edge, fully opaque alpha255. Opposite edges wrap seamlessly horizontally and vertically. Broad readable painted shapes, restrained fine detail, even diffuse illumination. No scene, no creature silhouette, no text, no border, no vignette, no directional cast shadows. Soft muted lavender wing membrane with delicate branching dusty plum veins, broad gentle organic cell shapes, subtle pale lilac satin highlights. Flat supple leathery surface, no feathers, no scallop tiles, no lace; preserve anatomical wing membrane identity. Mid-value lavender and subdued purple veins, not glowing."
+    },
+    {
+      "file": "maggot-rose-carapace.png",
+      "prompt": "Use case: stylized-concept. Original production seamless square 1024x1024 albedo texture for Kawaii RuneScape overhaul, cute hand-painted storybook art. Flat orthographic material swatch filling all pixels edge to edge, fully opaque alpha255. Opposite edges wrap seamlessly horizontally and vertically. Broad readable painted shapes, restrained fine detail, even diffuse illumination. No scene, no creature silhouette, no text, no border, no vignette, no directional cast shadows. Dusty rose insect carapace surface, small overlapping broad rounded plates with muted raspberry seams and softly brushed blush edges. Low-contrast satin shell, subdued warm pink overall, occasional tiny desaturated ivory speckles. Six or so plates across width, gentle organic irregularity, not jewels or candy. Clearly opaque warm rose shell material."
+    },
+    {
+      "file": "maggot-pearl-belly.png",
+      "prompt": "Use case: stylized-concept. Original production seamless square 1024x1024 albedo texture for Kawaii RuneScape overhaul, cute hand-painted storybook art. Flat orthographic material swatch filling all pixels edge to edge, fully opaque alpha255. Opposite edges wrap seamlessly horizontally and vertically. Broad readable painted shapes, restrained fine detail, even diffuse illumination. No scene, no creature silhouette, no text, no border, no vignette, no directional cast shadows. Pale warm ivory larval skin, soft shallow horizontal segmented folds with subtle peach-lilac grooves and broad pearly cream highlights. A supple opaque velvety skin material, minimal small-scale detail, quiet ivory base; no fur, scales, faces or eyes. Rounded soft folds filling entire image; not an isolated larva."
+    },
+    {
+      "file": "maggot-lair-earth.png",
+      "prompt": "Use case: stylized-concept. Original production seamless square 1024x1024 albedo texture for Kawaii RuneScape overhaul, cute hand-painted storybook art. Flat orthographic material swatch filling all pixels edge to edge, fully opaque alpha255. Opposite edges wrap seamlessly horizontally and vertically. Broad readable painted shapes, restrained fine detail, even diffuse illumination. No scene, no creature silhouette, no text, no border, no vignette, no directional cast shadows. Muted mauve-brown earth for a cozy dark-fantasy insect nest floor. Broad soft packed soil patches, small rounded dusty lilac pebbles and short chestnut root strands, restrained cream grit. Medium-dark plum/biscuit ground, no bright flowers, no symbols, no egg objects. Keep floor relatively quiet so combat effects stay readable."
+    },
+    {
+      "file": "maggot-nest-silk.png",
+      "prompt": "Use case: stylized-concept. Original production seamless square 1024x1024 albedo texture for Kawaii RuneScape overhaul, cute hand-painted storybook art. Flat orthographic material swatch filling all pixels edge to edge, fully opaque alpha255. Opposite edges wrap seamlessly horizontally and vertically. Broad readable painted shapes, restrained fine detail, even diffuse illumination. No scene, no creature silhouette, no text, no border, no vignette, no directional cast shadows. Opaque pale dusty pink nest lining, organically layered smooth satin silk folds and fine curling ivory silk strands, occasional rounded pearl-colored oval bumps embedded in the surface. Soft muted blush and lavender seam tones, very low gloss, broad gently undulating shapes. A continuous opaque insect nest lining material, not transparent cobwebs, no isolated eggs, no scene."
+    },
+    {
+      "file": "maggot-ivory-bone.png",
+      "prompt": "Use case: stylized-concept. Original production seamless square 1024x1024 albedo texture for Kawaii RuneScape overhaul, cute hand-painted storybook art. Flat orthographic material swatch filling all pixels edge to edge, fully opaque alpha255. Opposite edges wrap seamlessly horizontally and vertically. Broad readable painted shapes, restrained fine detail, even diffuse illumination. No scene, no creature silhouette, no text, no border, no vignette, no directional cast shadows. Warm creamy ivory bone material with understated longitudinal biscuit striations, tiny pale lilac pores and smoothly painted cream highlights. Entire image continuous bone surface, not pictures of bones or skulls. Subtle low-contrast toy-ivory appearance, preserving anatomical bone identity. No cracks, no red stains, no black gaps."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "mode": "Built-in image_gen (no CLI fallback)",
+  "date": "2026-11-15",
+  "assets": [
+    {
+      "file": "storybook-abyssal-cells.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamless repeating material swatch filling the image edge to edge; opposite edges wrap in both directions. Fully opaque, every pixel alpha 255. No scene or isolated object. Organic abyssal wall with large rounded irregular fleshy cell shapes, broad curved ridges and gently recessed seams. Deep dusty plum, muted raspberry, blush ridge highlights. Stylized soft waxy organic material, subtle capillary lines, dark readable cracks. Cute dark-fantasy surface, not candy, no eyes, no faces, no symbols."
+    },
+    {
+      "file": "storybook-abyssal-ripples.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamless repeating material swatch filling the image edge to edge; opposite edges wrap in both directions. Fully opaque, every pixel alpha 255. No scene or isolated object. Organic abyssal floor of softly rounded interlocking folds and looping ridges, irregular meandering fleshy rosettes. Mid-value dusty wine and mauve, rose highlights, deep plum grooves. Clearly different from rock, soft velvety dark-fantasy organic tissue. No organs, faces, eyes, symbols or objects."
+    },
+    {
+      "file": "storybook-web-floor.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamless repeating material swatch filling the image edge to edge; opposite edges wrap in both directions. Fully opaque, every pixel alpha 255. No scene or isolated object. Dense overlapping fine ivory spider silk on a medium dusty lavender stone backing. Several irregular intersecting radial webs connected by loose looping silk strands; webbing spans tile edges. Readable ivory strands with sparse satin pink highlights; much of purple backing visible. A web-covered dungeon floor, not lace cloth or hexagon mesh."
+    },
+    {
+      "file": "storybook-web-floor-dense.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamless repeating material swatch filling the image edge to edge; opposite edges wrap in both directions. Fully opaque, every pixel alpha 255. No scene or isolated object. Thick tangled overlapping spider silk over dusty plum dungeon backing. Layered irregular radial webs with loosely spun fibrous patches and soft cream/pale lavender threads; around 70 percent silky web coverage, small dark plum gaps. Readable broad strands, no spiders, no dew, no gems, no centered single web."
+    },
+    {
+      "file": "storybook-pine.png",
+      "cutout": true,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamlessly repeating foliage cutout texture, flat leaf sprays distributed across the entire tile, not an isolated tree or centered bunch. Actual transparent PNG alpha gaps between sprays and along all four edges, about 35 percent empty. Leaves and branches opaque. NO checkerboard pattern or colored backdrop. Rounded stylized stone-pine needle fans on delicate chestnut twigs. Airy branching sprays with short soft needles, muted jade and sage green with mint tips. Preserve distinct conifer identity. No flowers, snow or cones. Visible gaps in foliage."
+    },
+    {
+      "file": "storybook-acacia.png",
+      "cutout": true,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamlessly repeating foliage cutout texture, flat leaf sprays distributed across the entire tile, not an isolated tree or centered bunch. Actual transparent PNG alpha gaps between sprays and along all four edges, about 35 percent empty. Leaves and branches opaque. NO checkerboard pattern or colored backdrop. Delicate acacia sprays with paired small oval leaflets along curved thin honey-brown twigs, subdued warm sage leaves and soft yellow-green tips. Fine feathery umbrella-tree canopy foliage, broad clear storybook shapes. No flowers or snow."
+    },
+    {
+      "file": "storybook-darkwood.png",
+      "cutout": true,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamlessly repeating foliage cutout texture, flat leaf sprays distributed across the entire tile, not an isolated tree or centered bunch. Actual transparent PNG alpha gaps between sprays and along all four edges, about 35 percent empty. Leaves and branches opaque. NO checkerboard pattern or colored backdrop. Darkwood canopy sprays of rounded pointed leaves in deep muted forest teal and dusty plum, pale desaturated sage veins on slender dark violet twigs. Dark enchanted forest identity, quiet low contrast but distinct leaf silhouettes. No glow, no flowers, no stars."
+    },
+    {
+      "file": "storybook-diseased-leaves.png",
+      "cutout": true,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamlessly repeating foliage cutout texture, flat leaf sprays distributed across the entire tile, not an isolated tree or centered bunch. Actual transparent PNG alpha gaps between sprays and along all four edges, about 35 percent empty. Leaves and branches opaque. NO checkerboard pattern or colored backdrop. Sparse visibly wilted foliage with curled rounded leaves, ochre and muted olive edges, dusty mauve blotches, occasional holes and bare thin brown twigs. Distinct unhealthy tree identity, attractive storybook drawing without making foliage look healthy. No flowers, insects or skulls."
+    },
+    {
+      "file": "storybook-winter-diseased.png",
+      "cutout": true,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Seamlessly repeating foliage cutout texture, flat leaf sprays distributed across the entire tile, not an isolated tree or centered bunch. Actual transparent PNG alpha gaps between sprays and along all four edges, about 35 percent empty. Leaves and branches opaque. NO checkerboard pattern or colored backdrop. Sparse wilted ochre and muted olive leaves with dusty mauve blotches, curled tips and bare thin brown twigs; small uneven opaque ivory snow caps rest on leaf upper edges. Preserve visible diseased foliage below snow, attractive storybook winter drawing. No healthy lush canopy, no background."
+    },
+    {
+      "file": "storybook-painting-landscape.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Opaque square framed-content painting WITHOUT an actual frame, composition reaches all image edges. Cozy storybook landscape of rolling sage hills, a winding cream path toward a small distant honey-stone castle with dusty rose roofs under pale blue sky and rounded cream clouds. Calm scenic wall painting, simplified hand-painted readable shapes, no characters, lettering or border."
+    },
+    {
+      "file": "storybook-painting-king.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Opaque square portrait painting WITHOUT frame, fill every pixel. Friendly adult medieval king, centered waist-up three-quarter portrait wearing a dusty rose tunic and small restrained gold crown, hands gently folded at waist. Brown hair and short beard, warm human skin, dignified gentle expression; sage hills and pale blue sky behind. Storybook painted anatomy, no oversized chibi head, no text or border."
+    },
+    {
+      "file": "storybook-painting-elf.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Opaque square portrait painting WITHOUT frame, fill every pixel. Friendly adult male elf archer in a soft sage-green hood and tunic, chest-up three-quarter portrait, pointed ears, chestnut hair, tan skin; one slender wooden bow runs vertically along left side. Calm gentle expression, muted woodland background. Storybook painted anatomy, no oversized chibi head, no text or border."
+    },
+    {
+      "file": "storybook-painting-winter.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Original production albedo artwork for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 image, flat orthographic view, broad readable shapes and restrained painterly detail. Even diffuse illumination, no cast shadows, no vignette, no lettering, no watermark. Opaque square scenic painting WITHOUT frame, fill every pixel. Quiet storybook snowy mountain landscape at twilight, layered rounded lavender mountains with ivory snow caps, a small warm pale moon high left, snow-dusted dark sage conifers in foreground. Deep periwinkle sky, gentle hand-painted shapes. No lettering, stars shaped like stickers, characters or border."
+    }
+  ]
+}

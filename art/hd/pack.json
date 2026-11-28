@@ -1,0 +1,512 @@
+{
+  "schema": 1,
+  "name": "Kawaii — storybook surfaces",
+  "replacements": {
+    "GRASS_1": "clover-grass.png",
+    "GRASS_2": "clover-grass.png",
+    "GRASS_3": "clover-grass.png",
+    "COLORED_GRASS": "clover-grass.png",
+    "BRICK": "cream-stone.png",
+    "BRICK_BROWN": "cream-stone.png",
+    "SAND_BRICK": "cream-stone.png",
+    "WOOD_PLANKS_1": "honey-wood.png",
+    "SIMPLE_GRAIN_WOOD": "honey-wood.png",
+    "WOOD_GRAIN": "honey-wood.png",
+    "WOOD_GRAIN_2": "honey-wood.png",
+    "ROOF_SHINGLES_RED": "rose-roof.png",
+    "ROOF_SHINGLES_GRAY": "rose-roof.png",
+    "HD_BRICK": "cream-stone.png",
+    "HD_BRICK_BROWN": "cream-stone.png",
+    "HD_SAND_BRICK": "cream-stone.png",
+    "BRICK_BROWN_HORIZONTAL": "cream-stone.png",
+    "WALL_STONE": "cream-stone.png",
+    "WOOD_GRAIN_3": "honey-wood.png",
+    "DARK_WOOD": "honey-wood.png",
+    "CLEAN_WOOD_FLOOR": "honey-wood.png",
+    "HD_SIMPLE_GRAIN_WOOD": "honey-wood.png",
+    "HD_WOOD_PLANKS_1": "honey-wood.png",
+    "HD_WOOD_PLANKS_2": "honey-wood.png",
+    "HD_ROOF_SHINGLES_RED": "rose-roof.png",
+    "HD_ROOF_SHINGLES_GRAY": "rose-roof.png",
+    "ROOF_BRICK_TILE": "rose-roof.png",
+    "HD_ROOF_BRICK_TILE": "rose-roof.png",
+    "ROOF_SLATE": "rose-roof.png",
+    "WINTER_HD_ROOF_SHINGLES_RED": "snowy-rose-roof.png",
+    "WINTER_HD_ROOF_SHINGLES_GRAY": "snowy-rose-roof.png",
+    "WINTER_HD_ROOF_BRICK_TILES": "snowy-rose-roof.png",
+    "WINTER_HD_ROOF_SLATE": "snowy-rose-roof.png",
+    "DIRT_1": "storybook-dirt.png",
+    "DIRT_2": "storybook-dirt.png",
+    "GRUNGE_1": "storybook-dirt.png",
+    "GRUNGE_2": "storybook-dirt.png",
+    "GRUNGE_3": "storybook-dirt.png",
+    "SAND_1": "peach-sand.png",
+    "SAND_2": "peach-sand.png",
+    "SAND_3": "peach-sand.png",
+    "SAND_4": "peach-sand.png",
+    "SAND_5": "peach-sand.png",
+    "ROCK_1": "lavender-rock.png",
+    "ROCK_2": "lavender-rock.png",
+    "ROCK_3": "lavender-rock.png",
+    "ROCK_4": "lavender-rock.png",
+    "ROCK_5": "lavender-rock.png",
+    "ROCK_6": "lavender-rock.png",
+    "ROCK_7": "lavender-rock.png",
+    "STONE": "lavender-rock.png",
+    "SMOOTH_STONE": "lavender-rock.png",
+    "CONCRETE": "lavender-rock.png",
+    "CONCRETE_DARK": "lavender-rock.png",
+    "HD_CONCRETE": "lavender-rock.png",
+    "FALADOR_PATH_BRICK": "pastel-cobbles.png",
+    "BRICK_PATH": "pastel-cobbles.png",
+    "JAGGED_STONE_TILE": "pastel-cobbles.png",
+    "STONE_PATTERN": "pastel-cobbles.png",
+    "HD_STONE_PATTERN": "pastel-cobbles.png",
+    "FORTIS_ROADS": "pastel-cobbles.png",
+    "GRAVEL": "pastel-cobbles.png",
+    "BARK": "chestnut-bark.png",
+    "BARK_STONEPINE": "chestnut-bark.png",
+    "BARK_STONEPINE_2": "chestnut-bark.png",
+    "CARPET": "soft-linen.png",
+    "BURLAP": "soft-linen.png",
+    "SMOOTH_SNOW": "powder-snow.png",
+    "SMOOTH_SNOW_COLORED": "powder-snow.png",
+    "SNOW_1": "powder-snow.png",
+    "SNOW_2": "powder-snow.png",
+    "SNOW_3": "powder-snow.png",
+    "SNOW_ROOF": "powder-snow.png",
+    "WINTER_JAGGED_STONE_TILE": "powder-snow.png",
+    "KAWAII_GOBLIN_SKIN": "goblin-skin.png",
+    "KAWAII_GOBLIN_CLOTH": "soft-linen.png",
+    "KAWAII_CREATURE_WOOL": "storybook-wool.png",
+    "KAWAII_CREATURE_FEATHERS": "storybook-feathers.png",
+    "KAWAII_CREATURE_FUR": "storybook-fur.png",
+    "FROZEN_ABYSSAL_WHIP": "storybook-frost.png",
+    "HD_INFERNAL_CAPE": "storybook-infernal-cape.png",
+    "FIRE_CAPE": "storybook-fire-cape.png",
+    "INFERNAL_CAPE": "storybook-infernal-cape.png",
+    "LEGACY_INFERNAL_CAPE": "storybook-infernal-cape.png",
+    "KAWAII_TOWN_CLOTH": "soft-linen.png",
+    "HAY": "storybook-thatch.png",
+    "HD_HAY": "storybook-thatch.png",
+    "TEXTURE_THATCHED02": "storybook-thatch.png",
+    "CLEAN_TILE": "storybook-ceramic.png",
+    "TILE_SMALL_1": "storybook-ceramic.png",
+    "TILE_SMALL_2": "storybook-ceramic.png",
+    "TILES_2X2_1": "storybook-ceramic.png",
+    "TILES_2X2_2": "storybook-ceramic.png",
+    "WORN_TILES": "storybook-ceramic.png",
+    "MARBLE": "storybook-marble.png",
+    "MARBLE_1": "storybook-marble.png",
+    "MARBLE_2": "storybook-marble.png",
+    "MARBLE_3": "storybook-marble.png",
+    "KAWAII_TOWN_METAL": "storybook-metal.png",
+    "WINTER_LEAVES_SIDE": "storybook-winter-leaves.png",
+    "WINTER_LEAVES_SIDE_ALT": "storybook-winter-leaves.png",
+    "WINTER_LEAVES_TOP": "storybook-winter-leaves.png",
+    "AUTUMN_LEAVES_YELLOW_SIDE": "storybook-autumn-leaves.png",
+    "AUTUMN_LEAVES_YELLOW_TOP": "storybook-autumn-leaves.png",
+    "AUTUMN_LEAVES_ORANGE_SIDE": "storybook-autumn-leaves.png",
+    "AUTUMN_LEAVES_ORANGE_SIDE_ALT": "storybook-autumn-leaves.png",
+    "AUTUMN_LEAVES_ORANGE_TOP": "storybook-autumn-leaves.png",
+    "AUTUMN_LEAVES_RED_SIDE": "storybook-autumn-leaves.png",
+    "AUTUMN_LEAVES_RED_TOP": "storybook-autumn-leaves.png",
+    "LEAVES_SIDE": "storybook-leaves.png",
+    "LEAVES_SIDE_ALT": "storybook-leaves.png",
+    "LEAVES_TOP": "storybook-leaves.png",
+    "SHAYZIEN_LEAVES_TOP": "storybook-leaves.png",
+    "SHAYZIEN_LEAVES_SIDE": "storybook-leaves.png",
+    "LEAFY_JATOBA": "storybook-leaves.png",
+    "LEAFY_JATOBA_TILED": "storybook-leaves.png",
+    "LEAFY_CAMPHOR": "storybook-leaves.png",
+    "LEAFY_CAMPHOR_TILED": "storybook-leaves.png",
+    "LEAFY_IRONWOOD": "storybook-leaves.png",
+    "LEAFY_IRONWOOD_TILED": "storybook-leaves.png",
+    "LEAFY_ROSEWOOD": "storybook-leaves.png",
+    "LEAFY_ROSEWOOD_TILED": "storybook-leaves.png",
+    "LAVA": "storybook-ember-lava.png",
+    "HD_LAVA_3": "storybook-ember-lava.png",
+    "MAGIC_STARS": "storybook-magic-sparkles.png",
+    "KAWAII_GEAR_METAL": "storybook-metal.png",
+    "KAWAII_GEAR_CLOTH": "soft-linen.png",
+    "KAWAII_GEAR_LEATHER": "storybook-gear-leather.png",
+    "KAWAII_GEAR_ROSE": "rose-enamel-gear-v2.png",
+    "KAWAII_GEAR_LAVENDER": "lavender-quilt-gear.png",
+    "KAWAII_GEAR_MINT": "mint-leather-gear.png",
+    "KAWAII_ARENA_CRYSTAL": "raid-crystal-masonry.png",
+    "KAWAII_ARENA_ROSE": "raid-rose-masonry-v2.png",
+    "KAWAII_ARENA_LOTUS": "raid-lotus-masonry.png",
+    "CRATE": "storybook-crate-wood.png",
+    "HD_CRATE": "storybook-crate-wood.png",
+    "WATTLE_1": "storybook-plaster.png",
+    "ROPE": "storybook-rope.png",
+    "ROOF_BRICK_TILE_GREEN": "storybook-mint-roof.png",
+    "ROOF_BRICK_TILE_DARK": "rose-roof.png",
+    "MARBLE_DARK": "storybook-plum-marble.png",
+    "MARBLE_4": "storybook-plum-marble.png",
+    "MARBLE_4_LOW_CONTRAST": "storybook-plum-marble.png",
+    "BRICK_CAM_TORUM": "raid-crystal-masonry.png",
+    "BRICK_CAM_TORUM_2": "raid-crystal-masonry.png",
+    "SANDSTONE": "raid-lotus-masonry.png",
+    "METALLIC_1": "storybook-metal.png",
+    "METALLIC_2": "storybook-metal.png",
+    "FUR": "storybook-fur.png",
+    "RED_LAVA": "storybook-ember-lava.png",
+    "HD_LAVA_1": "storybook-ember-lava.png",
+    "HD_LAVA_2": "storybook-ember-lava.png",
+    "HD_MAGMA_1": "storybook-ember-lava.png",
+    "HD_MAGMA_2": "storybook-ember-lava.png",
+    "WILLOW_LEAVES": "storybook-willow.png",
+    "MAPLE_LEAVES": "storybook-maple.png",
+    "LEAFYTREE_AUTUMN01": "storybook-maple.png",
+    "LEAFYTREE_TILED_AUTUMN01": "storybook-maple.png",
+    "LEAFYTREE_AUTUMN02": "storybook-maple.png",
+    "LEAFYTREE_TILED_AUTUMN02": "storybook-maple.png",
+    "AUTUMN_WILLOW_LEAVES": "storybook-autumn-leaves.png",
+    "WINTER_WILLOW_LEAVES": "storybook-winter-leaves.png",
+    "WINTER_MAPLE_LEAVES": "storybook-winter-leaves.png",
+    "MOSS": "storybook-moss.png",
+    "ABYSSAL": "storybook-abyssal-cells.png",
+    "ABYSSAL_2": "storybook-abyssal-ripples.png",
+    "GROUND_WEB_1": "araxxor-silk-floor-v2.png",
+    "GROUND_WEB_2": "araxxor-silk-floor-v2.png",
+    "GROUND_WEB_3": "araxxor-silk-floor-v2.png",
+    "LEAFY_STONEPINE01": "storybook-pine.png",
+    "LEAFY_ACACIA01": "storybook-acacia.png",
+    "LEAFYTREE_DARKWOOD": "storybook-darkwood.png",
+    "LEAFYTREE_DARKWOOD_TILED": "storybook-darkwood.png",
+    "LEAVES_DISEASED": "storybook-diseased-leaves.png",
+    "LEAFY_JATOBA_DISEASED": "storybook-diseased-leaves.png",
+    "LEAFY_JATOBA_DISEASED_TILED": "storybook-diseased-leaves.png",
+    "LEAFY_CAMPHOR_DISEASED": "storybook-diseased-leaves.png",
+    "LEAFY_CAMPHOR_DISEASED_TILED": "storybook-diseased-leaves.png",
+    "LEAFY_IRONWOOD_DISEASED": "storybook-diseased-leaves.png",
+    "LEAFY_IRONWOOD_DISEASED_TILED": "storybook-diseased-leaves.png",
+    "LEAFY_ROSEWOOD_DISEASED": "storybook-diseased-leaves.png",
+    "LEAFY_ROSEWOOD_DISEASED_TILED": "storybook-diseased-leaves.png",
+    "WINTER_LEAVES_DISEASED": "storybook-winter-diseased.png",
+    "PAINTING_LANDSCAPE": "storybook-painting-landscape.png",
+    "PAINTING_KING": "storybook-painting-king.png",
+    "WINTER_PAINTING_KING": "storybook-painting-king.png",
+    "PAINTING_ELF": "storybook-painting-elf.png",
+    "WINTER_PAINTING_ELF": "storybook-painting-elf.png",
+    "WINTER_PAINTING_LANDSCAPE": "storybook-painting-winter.png",
+    "KAWAII_MAGGOT_WING": "maggot-lilac-membrane.png",
+    "KAWAII_MAGGOT_CARAPACE": "maggot-rose-carapace.png",
+    "KAWAII_MAGGOT_BELLY": "maggot-pearl-belly.png",
+    "KAWAII_MAGGOT_BONE": "maggot-ivory-bone.png",
+    "KAWAII_ARENA_MAGGOT_EARTH": "maggot-lair-earth.png",
+    "KAWAII_ARENA_MAGGOT_NEST": "maggot-nest-silk.png",
+    "KAWAII_ARENA_MAGGOT_BONE": "maggot-ivory-bone.png",
+    "KAWAII_ARENA_MAGGOT_ROSE": "maggot-rose-carapace.png",
+    "KAWAII_GEAR_PLUM": "storybook-plum-marble.png",
+    "KAWAII_GEAR_PARCHMENT": "soft-linen.png",
+    "KAWAII_GEAR_EMBER": "storybook-ember-lava.png",
+    "KAWAII_ARENA_IVORY": "storybook-marble.png",
+    "KAWAII_ARENA_LAVENDER": "lavender-quilt-gear.png",
+    "KAWAII_ARENA_MINT": "mint-leather-gear.png",
+    "KAWAII_NPC_MINT": "bestiary-mint-scales.png",
+    "KAWAII_NPC_LILAC": "bestiary-lilac-hide.png",
+    "KAWAII_NPC_ROSE": "bestiary-rose-shell.png",
+    "KAWAII_NPC_IVORY": "maggot-ivory-bone.png",
+    "KAWAII_NPC_ICE": "storybook-frost.png",
+    "KAWAII_NPC_PLUM": "storybook-plum-marble.png",
+    "KAWAII_NPC_BARK": "chestnut-bark.png",
+    "KAWAII_NPC_FUR": "storybook-fur.png",
+    "KAWAII_NPC_FEATHER": "storybook-feathers.png",
+    "KAWAII_GEAR_ICE": "storybook-frost.png",
+    "KAWAII_GEAR_HONEY": "honey-wood.png",
+    "KAWAII_ARENA_PLUM": "storybook-plum-marble.png",
+    "KAWAII_ARENA_WOOD": "honey-wood.png",
+    "KAWAII_TITANS_FIRE": "royal-titans-rose-basalt.png",
+    "KAWAII_TITANS_ICE": "royal-titans-pearl-frost.png",
+    "KAWAII_TITANS_PEARL": "maggot-ivory-bone.png",
+    "KAWAII_TITANS_ROSE_ARMOUR": "rose-enamel-gear-v2.png",
+    "KAWAII_TITANS_LAVENDER": "bestiary-lilac-hide.png",
+    "KAWAII_ARAXXOR_SHELL": "araxxor-rose-carapace.png",
+    "KAWAII_ARAXXOR_LEGS": "bestiary-lilac-hide.png",
+    "KAWAII_ARAXXOR_PEARL": "maggot-ivory-bone.png",
+    "KAWAII_ARENA_ARAXXOR_ROCK": "araxxor-lilac-cavern.png",
+    "KAWAII_ARENA_ARAXXOR_FLOOR": "araxxor-silk-floor-v2.png",
+    "KAWAII_ARENA_ARAXXOR_SILK": "araxxor-hanging-silk.png",
+    "KAWAII_ARENA_ARAXXOR_BARK": "chestnut-bark.png",
+    "KAWAII_ARENA_TITANS_ICE": "royal-titans-pearl-frost.png",
+    "KAWAII_ARENA_TITANS_FIRE": "royal-titans-rose-basalt.png",
+    "KAWAII_ARENA_TITANS_SNOW": "storybook-frost.png",
+    "KAWAII_ARENA_TITANS_ROCK": "araxxor-lilac-cavern.png",
+    "KAWAII_ARENA_TITANS_EARTH": "maggot-lair-earth.png",
+    "KAWAII_GEAR_ARMOUR_PEARL": "armour-pearl-engraving.png",
+    "KAWAII_GEAR_ARMOUR_GOLD": "armour-champagne-filigree.png",
+    "KAWAII_GEAR_ARMOUR_LINING": "armour-plum-stitch.png"
+  },
+  "preserveBaseColors": [
+    "CARPET",
+    "BURLAP",
+    "KAWAII_GOBLIN_CLOTH",
+    "KAWAII_CREATURE_WOOL",
+    "KAWAII_CREATURE_FEATHERS",
+    "KAWAII_CREATURE_FUR",
+    "KAWAII_TOWN_CLOTH",
+    "KAWAII_TOWN_METAL",
+    "KAWAII_GEAR_METAL",
+    "KAWAII_GEAR_CLOTH",
+    "KAWAII_GEAR_LEATHER",
+    "METALLIC_1",
+    "METALLIC_2",
+    "FUR"
+  ],
+  "customMaterials": [
+    {
+      "name": "KAWAII_GOBLIN_SKIN"
+    },
+    {
+      "name": "KAWAII_GOBLIN_CLOTH"
+    },
+    {
+      "name": "KAWAII_CREATURE_WOOL"
+    },
+    {
+      "name": "KAWAII_CREATURE_FEATHERS"
+    },
+    {
+      "name": "KAWAII_CREATURE_FUR"
+    },
+    {
+      "name": "KAWAII_TOWN_CLOTH"
+    },
+    {
+      "name": "KAWAII_TOWN_METAL"
+    },
+    {
+      "name": "KAWAII_GEAR_METAL"
+    },
+    {
+      "name": "KAWAII_GEAR_CLOTH"
+    },
+    {
+      "name": "KAWAII_GEAR_LEATHER"
+    },
+    {
+      "name": "KAWAII_GEAR_ROSE"
+    },
+    {
+      "name": "KAWAII_GEAR_LAVENDER"
+    },
+    {
+      "name": "KAWAII_GEAR_MINT"
+    },
+    {
+      "name": "KAWAII_ARENA_CRYSTAL"
+    },
+    {
+      "name": "KAWAII_ARENA_ROSE"
+    },
+    {
+      "name": "KAWAII_ARENA_LOTUS"
+    },
+    {
+      "name": "KAWAII_MAGGOT_WING"
+    },
+    {
+      "name": "KAWAII_MAGGOT_CARAPACE"
+    },
+    {
+      "name": "KAWAII_MAGGOT_BELLY"
+    },
+    {
+      "name": "KAWAII_MAGGOT_BONE"
+    },
+    {
+      "name": "KAWAII_ARENA_MAGGOT_EARTH"
+    },
+    {
+      "name": "KAWAII_ARENA_MAGGOT_NEST"
+    },
+    {
+      "name": "KAWAII_ARENA_MAGGOT_BONE"
+    },
+    {
+      "name": "KAWAII_ARENA_MAGGOT_ROSE"
+    },
+    {
+      "name": "KAWAII_GEAR_PLUM"
+    },
+    {
+      "name": "KAWAII_GEAR_PARCHMENT"
+    },
+    {
+      "name": "KAWAII_GEAR_EMBER"
+    },
+    {
+      "name": "KAWAII_NPC_MINT"
+    },
+    {
+      "name": "KAWAII_NPC_LILAC"
+    },
+    {
+      "name": "KAWAII_NPC_ROSE"
+    },
+    {
+      "name": "KAWAII_NPC_IVORY"
+    },
+    {
+      "name": "KAWAII_NPC_ICE"
+    },
+    {
+      "name": "KAWAII_NPC_PLUM"
+    },
+    {
+      "name": "KAWAII_NPC_BARK"
+    },
+    {
+      "name": "KAWAII_NPC_FUR"
+    },
+    {
+      "name": "KAWAII_NPC_FEATHER"
+    },
+    {
+      "name": "KAWAII_GEAR_ICE"
+    },
+    {
+      "name": "KAWAII_GEAR_HONEY"
+    },
+    {
+      "name": "KAWAII_ARENA_PLUM"
+    },
+    {
+      "name": "KAWAII_ARENA_WOOD"
+    },
+    {
+      "name": "KAWAII_ARENA_MINT"
+    },
+    {
+      "name": "KAWAII_ARENA_IVORY"
+    },
+    {
+      "name": "KAWAII_ARENA_LAVENDER"
+    },
+    {
+      "name": "KAWAII_ARAXXOR_SHELL"
+    },
+    {
+      "name": "KAWAII_ARAXXOR_LEGS"
+    },
+    {
+      "name": "KAWAII_ARAXXOR_PEARL"
+    },
+    {
+      "name": "KAWAII_ARENA_ARAXXOR_ROCK"
+    },
+    {
+      "name": "KAWAII_ARENA_ARAXXOR_FLOOR"
+    },
+    {
+      "name": "KAWAII_ARENA_ARAXXOR_SILK",
+      "hasTransparency": true,
+      "doubleSidedFaces": true
+    },
+    {
+      "name": "KAWAII_ARENA_ARAXXOR_BARK"
+    },
+    {
+      "name": "KAWAII_TITANS_FIRE"
+    },
+    {
+      "name": "KAWAII_TITANS_ICE"
+    },
+    {
+      "name": "KAWAII_TITANS_PEARL"
+    },
+    {
+      "name": "KAWAII_TITANS_ROSE_ARMOUR"
+    },
+    {
+      "name": "KAWAII_TITANS_LAVENDER"
+    },
+    {
+      "name": "KAWAII_ARENA_TITANS_ICE"
+    },
+    {
+      "name": "KAWAII_ARENA_TITANS_FIRE"
+    },
+    {
+      "name": "KAWAII_ARENA_TITANS_SNOW"
+    },
+    {
+      "name": "KAWAII_ARENA_TITANS_ROCK"
+    },
+    {
+      "name": "KAWAII_ARENA_TITANS_EARTH"
+    },
+    {
+      "name": "KAWAII_GEAR_ARMOUR_PEARL"
+    },
+    {
+      "name": "KAWAII_GEAR_ARMOUR_GOLD"
+    },
+    {
+      "name": "KAWAII_GEAR_ARMOUR_LINING"
+    }
+  ],
+  "npcPalettes": "goblins.json",
+  "npcPaletteFiles": [
+    "creatures.json",
+    "townsfolk.json",
+    "maggot-king.json",
+    "bestiary.json"
+  ],
+  "equipmentCoverage": "equipment.json",
+  "arenas": "arenas.json",
+  "alphaCutoutMaterials": [
+    "WINTER_LEAVES_SIDE",
+    "WINTER_LEAVES_SIDE_ALT",
+    "WINTER_LEAVES_TOP",
+    "AUTUMN_LEAVES_YELLOW_SIDE",
+    "AUTUMN_LEAVES_YELLOW_TOP",
+    "AUTUMN_LEAVES_ORANGE_SIDE",
+    "AUTUMN_LEAVES_ORANGE_SIDE_ALT",
+    "AUTUMN_LEAVES_ORANGE_TOP",
+    "AUTUMN_LEAVES_RED_SIDE",
+    "AUTUMN_LEAVES_RED_TOP",
+    "LEAVES_SIDE",
+    "LEAVES_SIDE_ALT",
+    "LEAVES_TOP",
+    "SHAYZIEN_LEAVES_TOP",
+    "SHAYZIEN_LEAVES_SIDE",
+    "LEAFY_JATOBA",
+    "LEAFY_JATOBA_TILED",
+    "LEAFY_CAMPHOR",
+    "LEAFY_CAMPHOR_TILED",
+    "LEAFY_IRONWOOD",
+    "LEAFY_IRONWOOD_TILED",
+    "LEAFY_ROSEWOOD",
+    "LEAFY_ROSEWOOD_TILED",
+    "MAGIC_STARS",
+    "WILLOW_LEAVES",
+    "MAPLE_LEAVES",
+    "LEAFYTREE_AUTUMN01",
+    "LEAFYTREE_TILED_AUTUMN01",
+    "LEAFYTREE_AUTUMN02",
+    "LEAFYTREE_TILED_AUTUMN02",
+    "AUTUMN_WILLOW_LEAVES",
+    "WINTER_WILLOW_LEAVES",
+    "WINTER_MAPLE_LEAVES",
+    "MOSS",
+    "LEAFY_STONEPINE01",
+    "LEAFY_ACACIA01",
+    "LEAFYTREE_DARKWOOD",
+    "LEAFYTREE_DARKWOOD_TILED",
+    "LEAVES_DISEASED",
+    "LEAFY_JATOBA_DISEASED",
+    "LEAFY_JATOBA_DISEASED_TILED",
+    "LEAFY_CAMPHOR_DISEASED",
+    "LEAFY_CAMPHOR_DISEASED_TILED",
+    "LEAFY_IRONWOOD_DISEASED",
+    "LEAFY_IRONWOOD_DISEASED_TILED",
+    "LEAFY_ROSEWOOD_DISEASED",
+    "LEAFY_ROSEWOOD_DISEASED_TILED",
+    "WINTER_LEAVES_DISEASED",
+    "KAWAII_ARENA_ARAXXOR_SILK"
+  ],
+  "playerEquipment": "player-equipment.json"
+}

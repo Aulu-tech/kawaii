@@ -1,0 +1,35 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "file": "araxxor-silk-floor-v2.png",
+      "prompt": "Use case: stylized-concept. Asset type: original seamless square 1024x1024 game albedo texture, edge-to-edge, opaque. A restrained hand-painted spider lair floor for a cute storybook game: muted cool grey-lilac earthen stone, broad quiet irregular patches, a VERY sparse delicate network of fine ivory silk threads lying flat across it. About 85 percent exposed quiet ground, 15 percent subtle thin silk. Threads form loose irregular gently curved connections, no dense sheets, no big radial web centers, no lace doilies, no chunky ropes, no glowing lines, no hearts, no flowers. Very low background contrast, clean readable silk, pale pearl highlights on threads only. Flat orthographic surface, uniform diffuse light, no perspective, no objects, no lettering, no vignette, no framing. Seamless across all edges, designed to stay quiet when repeated under combat.",
+      "source": "art/hd/araxxor-silk-floor-v2.png"
+    },
+    {
+      "file": "araxxor-hanging-silk.png",
+      "prompt": "Use case: stylized-concept. Asset type: square 1024x1024 seamless transparent game texture for hanging spider silk. Genuinely transparent alpha background with open empty gaps taking approximately 80 percent of the image. Only fine softly painted pearl-ivory silk threads, subtly cool lavender shaded edges. Loose natural irregular connected spider silk mesh with curved scalloped threads and occasional delicate branching junctions. Low density, even distribution, broadly readable individual threads, no thick ropes, no solid sheets, no stone background, no purple fill, no dark backdrop, no checkerboard painted in the image, no dense fuzz, no lace doilies, no circular central web motif, no hearts or flowers or decorations. Elegant storybook softness, flat orthographic albedo, no directional light, no cast shadows, no lettering. Seamlessly repeating on four edges. Preserve real alpha transparency between the strands.",
+      "source": "art/hd/provenance/araxxor-hanging-silk-99abbbc3b6a5.png"
+    },
+    {
+      "file": "araxxor-rose-carapace.png",
+      "prompt": "Use case: stylized-concept. Asset type: original seamless square 1024x1024 opaque game albedo texture for a giant storybook spider's shell. Soft raspberry-rose chitin with rounded irregular subtly overlapping broad shell plates, broad pearl-pink rims and visible curved shell growth lines, deep restrained mulberry seams. Strong readable value separation with luminous cream-pink highlights against rose plates, without neon or glow. Elegant cute enamel finish, handpainted low-detail low-poly game texture. No flowers, no hearts, no scales like a fish, no fur, no webs, no cartoon face, no spider silhouette, no sphere, no mockup. Flat front-on material only, edge to edge, even diffuse lighting, no directional shadows or perspective, no text or borders. All four edges seamless.",
+      "source": "art/hd/araxxor-rose-carapace.png"
+    },
+    {
+      "file": "araxxor-lilac-cavern.png",
+      "prompt": "Use case: stylized-concept. Asset type: original seamless square 1024x1024 opaque game albedo texture. Cool dusty lilac cavern rock with broad irregular softly rounded stone facets, restrained deep plum crevices, gently lighter lavender bevels, occasional small pale mineral seams. A quiet elegant handpainted storybook cave material. Natural uneven geology, no brick wall, no regular paving grid, no flowers, no hearts, no webs, no glitter, no glowing gems. Gentle moderate contrast, flatter darker faces and clear soft edges, subdued enough behind a bright rose-and-pearl boss. Entire image is front-on rock surface, no perspective or objects, no directional light or strong cast shadows, no text or border. Seamless across four edges.",
+      "source": "art/hd/araxxor-lilac-cavern.png"
+    }
+  ],
+  "revisions": [
+    {
+      "file": "araxxor-hanging-silk.png",
+      "prompt": "Edit target: this transparent game web texture. Replace the broad cloudy bands with an OPEN mesh made only of slender individual silk threads, each 1 to 4 pixels wide at 1024 resolution. Remove ALL fog, haze, fuzz, solid triangular junctions, membranes, veils and sheets. Approximately 90 percent of the canvas should be completely transparent. A loose irregular interconnecting network of roughly 30 fine ivory curved threads, crossing and branching naturally, no radial spiderweb center. Clean crisp pale ivory thread cores with very subtle lavender antialiasing only directly along threads. No broad halos, no colored backing, no shadow, no opaque fill, no black background, no checkerboard drawing. Flat seamless square texture, preserve real transparent alpha in all gaps. Think fine sparse cobweb filaments, never fabric.",
+      "source": "art/hd/araxxor-hanging-silk.png",
+      "selected": true,
+      "reason": "Reduced thick silk sheets to fine strands; original hanging-silk candidate discarded."
+    }
+  ],
+  "pathBase": "repository root"
+}

@@ -1,0 +1,359 @@
+[
+  {
+    "id": 3010,
+    "gameval": "FAI_VARROCK_GUARD",
+    "family": "Guard",
+    "models": "[25671, 25685, 25684]",
+    "surfaces": [
+      {
+        "uvScale": 0.7,
+        "colors": [
+          7985,
+          8111,
+          8115,
+          8369,
+          8373,
+          8377,
+          8381
+        ],
+        "material": "KAWAII_TOWN_METAL"
+      }
+    ]
+  },
+  {
+    "id": 3106,
+    "gameval": "MAN",
+    "family": "Man",
+    "models": "[215, 246, 28515, 326, 26632, 177, 12138, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          6430,
+          43160
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 3107,
+    "gameval": "MAN2",
+    "family": "Man",
+    "models": "[217, 246, 28515, 326, 26619, 177, 28346, 185]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          3858,
+          12585
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 3108,
+    "gameval": "MAN3",
+    "family": "Man",
+    "models": "[235, 253, 28515, 326, 26632, 177, 27639, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          10518,
+          21660
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 3111,
+    "gameval": "WOMAN",
+    "family": "Woman",
+    "models": "[390, 18554, 3476, 353, 14397, 358, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          10508,
+          55194
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 3112,
+    "gameval": "WOMAN2",
+    "family": "Woman",
+    "models": "[391, 18914, 3476, 353, 14423, 358, 414, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          5652,
+          5784
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 3113,
+    "gameval": "WOMAN3",
+    "family": "Woman",
+    "models": "[393, 18554, 10685, 353, 435, 414, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          557,
+          920
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 4958,
+    "gameval": "WANTED_SOLUS_FAKE_WOMAN_BASE_CONFIG",
+    "family": "Woman",
+    "models": "[393, 18554, 10685, 353, 435, 414, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          557,
+          920
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 6818,
+    "gameval": "MAN_INDOOR",
+    "family": "Man",
+    "models": "[215, 246, 28515, 326, 26632, 177, 12138, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          6430,
+          43160
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 6987,
+    "gameval": "ZEAH_MAN",
+    "family": "Man",
+    "models": "[215, 246, 28515, 326, 26632, 177, 12138, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          6430,
+          43160
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 6988,
+    "gameval": "ZEAH_MAN2",
+    "family": "Man",
+    "models": "[217, 246, 28515, 326, 26619, 177, 28346, 185]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          3858,
+          12585
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 6989,
+    "gameval": "ZEAH_MAN3",
+    "family": "Man",
+    "models": "[235, 253, 28515, 326, 26632, 177, 27639, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          10518,
+          21660
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 6990,
+    "gameval": "ZEAH_WOMAN",
+    "family": "Woman",
+    "models": "[390, 18554, 3476, 353, 14397, 358, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          10508,
+          55194
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 6991,
+    "gameval": "ZEAH_WOMAN2",
+    "family": "Woman",
+    "models": "[391, 18914, 3476, 353, 14423, 358, 414, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          5652,
+          5784
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 6992,
+    "gameval": "ZEAH_WOMAN3",
+    "family": "Woman",
+    "models": "[393, 18554, 10685, 353, 435, 414, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          557,
+          920
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 7281,
+    "gameval": "CATA_MAN",
+    "family": "Man",
+    "models": "[215, 246, 28515, 326, 26632, 177, 12138, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          6430,
+          43160
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 10672,
+    "gameval": "BIM_MAN",
+    "family": "Man",
+    "models": "[235, 253, 28515, 326, 26632, 177, 27639, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          10518,
+          21660
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 10673,
+    "gameval": "BIM_MAN_2",
+    "family": "Man",
+    "models": "[215, 246, 28515, 326, 26632, 177, 12138, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          6430,
+          43160
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 10674,
+    "gameval": "BIM_WOMAN",
+    "family": "Woman",
+    "models": "[391, 18914, 3476, 353, 14423, 358, 414, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          8741,
+          25238
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 10728,
+    "gameval": "ZEAH_WOMAN_OUTSIDE",
+    "family": "Woman",
+    "models": "[390, 18554, 3476, 353, 14397, 358, 437]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          10508,
+          55194
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 11032,
+    "gameval": "AKD_MAN_CUTSCENE",
+    "family": "Man",
+    "models": "[217, 246, 28515, 326, 26619, 177, 28346, 185]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          3858,
+          12585
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  },
+  {
+    "id": 11057,
+    "gameval": "SHAYZIEN_MAN_1",
+    "family": "Man",
+    "models": "[215, 246, 28515, 326, 26632, 177, 12138, 181]",
+    "surfaces": [
+      {
+        "uvScale": 0.4,
+        "colors": [
+          10518,
+          21660
+        ],
+        "material": "KAWAII_TOWN_CLOTH"
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "file": "armour-pearl-engraving.png",
+      "prompt": "Use case: stylized-concept. Asset type: seamless opaque square game albedo for small-scale storybook armour plates. Original brushed pearl-silver metal with cool lavender recessed engraving, shallow graceful repeating leaf curls and broad clean satin highlights. Mostly calm pale silver plate area with restrained engraved detailing, thin warm ivory edges within the motif, clear medium lavender recesses so detail reads at low resolution. Elegant cute fantasy equipment, hand-painted simplified game texture, not photoreal. Flat front-on edge-to-edge material, diffuse even lighting, seamless all four edges, no border, no perspective, no objects, no armour silhouette, no text, no gems, no hearts, no glitter, no intense reflections. Fully opaque.",
+      "source": "art/hd/armour-pearl-engraving.png"
+    },
+    {
+      "file": "armour-champagne-filigree.png",
+      "prompt": "Use case: stylized-concept. Asset type: seamless opaque square game albedo for fantasy armour trim and buckles. Original warm champagne-gold satin metal, broad softly curved gold surfaces with restrained shallow repeating leaf scroll engraving. Honey-gold recesses, cream-gold bevel highlights, muted peach-gold midtones. Large readable simplified motifs and generous quiet space for small game models, elegant cute storybook equipment. Flat front-on edge-to-edge texture, even diffuse light without cast shadows, no perspective, no plate borders, no objects, no armour silhouette, no gemstones, no text, no glitter, no hearts. Seamless all four edges, fully opaque.",
+      "source": "art/hd/armour-champagne-filigree.png"
+    },
+    {
+      "file": "armour-plum-stitch.png",
+      "prompt": "Use case: stylized-concept. Asset type: seamless opaque square game albedo for storybook armour undercloth and leather joints. Deep muted mulberry-plum padded fabric with small broad diamond quilt seams, subdued dusty mauve thread stitches, soft textile weave, darker plum seam recesses and muted lavender fold edges. Clearly darker than pastel armour plates, no bright white thread, moderately low contrast within the fabric, readable at small game scale. Original hand-painted fantasy game texture. Flat front-on edge-to-edge material, even diffuse light, no vignette, no perspective, no objects, no garment silhouette, no text, no buttons, no hearts, no glitter. Seamless all four edges, fully opaque.",
+      "source": "art/hd/armour-plum-stitch.png"
+    }
+  ],
+  "pathBase": "repository root"
+}

@@ -1,0 +1,311 @@
+[
+  {
+    "id": 15740,
+    "gameval": "MAGGOT_KING_PET",
+    "models": "[61513]",
+    "surfaces": [
+      {
+        "material": "KAWAII_MAGGOT_WING",
+        "uvScale": 0.5,
+        "colors": [
+          32906,
+          32910,
+          32916
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_CARAPACE",
+        "uvScale": 0.5,
+        "colors": [
+          398,
+          520,
+          538,
+          790,
+          902,
+          904,
+          906,
+          910,
+          1560,
+          1564,
+          1566,
+          1568,
+          1686,
+          1936,
+          2699,
+          2960,
+          3734,
+          3988,
+          64396,
+          64400
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BELLY",
+        "uvScale": 0.5,
+        "colors": [
+          4890,
+          6558,
+          7586,
+          7706,
+          10398,
+          17566,
+          59796,
+          59920,
+          60826,
+          61598,
+          62878
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BONE",
+        "uvScale": 0.5,
+        "colors": [
+          4506,
+          4626,
+          4638,
+          4758,
+          5532,
+          8360
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15741,
+    "gameval": "MAGGOT_KING_CORPSE",
+    "models": "[61512]",
+    "surfaces": [
+      {
+        "material": "KAWAII_MAGGOT_WING",
+        "uvScale": 0.5,
+        "colors": [
+          32906,
+          32910,
+          32916
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_CARAPACE",
+        "uvScale": 0.5,
+        "colors": [
+          398,
+          520,
+          538,
+          790,
+          902,
+          904,
+          906,
+          910,
+          912,
+          914,
+          916,
+          1562,
+          1566,
+          1568,
+          1686,
+          1936,
+          2699,
+          2960,
+          3734,
+          3988,
+          64396,
+          64400
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BELLY",
+        "uvScale": 0.5,
+        "colors": [
+          5664,
+          5790,
+          10656,
+          12578,
+          12704
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BONE",
+        "uvScale": 0.5,
+        "colors": [
+          4506,
+          4626,
+          4758,
+          5532,
+          8360
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15742,
+    "gameval": "MAGGOT_KING",
+    "models": "[61512]",
+    "surfaces": [
+      {
+        "material": "KAWAII_MAGGOT_WING",
+        "uvScale": 0.5,
+        "colors": [
+          32906,
+          32910,
+          32916
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_CARAPACE",
+        "uvScale": 0.5,
+        "colors": [
+          398,
+          520,
+          538,
+          790,
+          902,
+          904,
+          906,
+          910,
+          912,
+          914,
+          916,
+          1562,
+          1566,
+          1568,
+          1686,
+          1936,
+          2699,
+          2960,
+          3734,
+          3988,
+          64396,
+          64400
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BELLY",
+        "uvScale": 0.5,
+        "colors": [
+          5664,
+          5790,
+          10656,
+          12578,
+          12704
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BONE",
+        "uvScale": 0.5,
+        "colors": [
+          4506,
+          4626,
+          4758,
+          5532,
+          8360
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15743,
+    "gameval": "UR_MAGGOT_LARVAE",
+    "models": "[61578]",
+    "surfaces": [
+      {
+        "material": "KAWAII_MAGGOT_BELLY",
+        "uvScale": 0.5,
+        "colors": [
+          12583,
+          12587
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_CARAPACE",
+        "uvScale": 0.5,
+        "colors": [
+          908,
+          910,
+          3635,
+          3745,
+          3757,
+          3875,
+          4005
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BONE",
+        "uvScale": 0.5,
+        "colors": [
+          6682
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16293,
+    "gameval": "POH_MAGGOT_KING_PET",
+    "models": "[61513]",
+    "surfaces": [
+      {
+        "material": "KAWAII_MAGGOT_WING",
+        "uvScale": 0.5,
+        "colors": [
+          32906,
+          32910,
+          32916
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_CARAPACE",
+        "uvScale": 0.5,
+        "colors": [
+          398,
+          520,
+          538,
+          790,
+          902,
+          904,
+          906,
+          910,
+          1560,
+          1564,
+          1566,
+          1568,
+          1686,
+          1936,
+          2699,
+          2960,
+          3734,
+          3988,
+          64396,
+          64400
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BELLY",
+        "uvScale": 0.5,
+        "colors": [
+          4890,
+          6558,
+          7586,
+          7706,
+          10398,
+          17566,
+          59796,
+          59920,
+          60826,
+          61598,
+          62878
+        ]
+      },
+      {
+        "material": "KAWAII_MAGGOT_BONE",
+        "uvScale": 0.5,
+        "colors": [
+          4506,
+          4626,
+          4638,
+          4758,
+          5532,
+          8360
+        ]
+      }
+    ]
+  }
+]

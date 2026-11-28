@@ -1,0 +1,464 @@
+[
+  {
+    "id": 3053,
+    "name": "Lava battlestaff",
+    "male": {
+      "models": [
+        534,
+        3665
+      ],
+      "textures": [
+        31
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        534,
+        3665
+      ],
+      "textures": [
+        31
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 31,
+        "material": "LAVA"
+      }
+    ]
+  },
+  {
+    "id": 3054,
+    "name": "Mystic lava staff",
+    "male": {
+      "models": [
+        534,
+        3665
+      ],
+      "textures": [
+        31
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        534,
+        3665
+      ],
+      "textures": [
+        31
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 31,
+        "material": "LAVA"
+      }
+    ]
+  },
+  {
+    "id": 6570,
+    "name": "Fire cape",
+    "male": {
+      "models": [
+        9638
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        9640
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 40,
+        "material": "FIRE_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 12371,
+    "name": "Lava dragon mask",
+    "male": {
+      "models": [
+        54267
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        54256
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 40,
+        "material": "FIRE_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 12773,
+    "name": "Volcanic abyssal whip",
+    "male": {
+      "models": [
+        56341
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        56341
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 40,
+        "material": "FIRE_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 12774,
+    "name": "Frozen abyssal whip",
+    "male": {
+      "models": [
+        56342
+      ],
+      "textures": [
+        53
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        56342
+      ],
+      "textures": [
+        53
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 53,
+        "material": "FROZEN_ABYSSAL_WHIP"
+      }
+    ]
+  },
+  {
+    "id": 12788,
+    "name": "Magic shortbow (i)",
+    "male": {
+      "models": [
+        47997
+      ],
+      "textures": [
+        34
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        47999
+      ],
+      "textures": [
+        34
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 34,
+        "material": "MAGIC_STARS"
+      }
+    ]
+  },
+  {
+    "id": 13329,
+    "name": "Fire max cape",
+    "male": {
+      "models": [
+        32820
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        32821
+      ],
+      "textures": [
+        31,
+        40
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 31,
+        "material": "LAVA"
+      },
+      {
+        "textureId": 40,
+        "material": "FIRE_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 21284,
+    "name": "Infernal max cape",
+    "male": {
+      "models": [
+        33105
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        33113
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 59,
+        "material": "INFERNAL_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 21285,
+    "name": "Infernal max cape",
+    "male": {
+      "models": [
+        33102
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        33114
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 59,
+        "material": "INFERNAL_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 21295,
+    "name": "Infernal cape",
+    "male": {
+      "models": [
+        33103
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        33111
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 59,
+        "material": "INFERNAL_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 23622,
+    "name": "Infernal cape",
+    "male": {
+      "models": [
+        33103
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        33111
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 59,
+        "material": "INFERNAL_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 24133,
+    "name": "Infernal max cape (l)",
+    "male": {
+      "models": [
+        33102
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        33114
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 59,
+        "material": "INFERNAL_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 24134,
+    "name": "Fire max cape (l)",
+    "male": {
+      "models": [
+        32820
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        32821
+      ],
+      "textures": [
+        31,
+        40
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 31,
+        "material": "LAVA"
+      },
+      {
+        "textureId": 40,
+        "material": "FIRE_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 24223,
+    "name": "Fire cape (l)",
+    "male": {
+      "models": [
+        9638
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        9640
+      ],
+      "textures": [
+        40
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 40,
+        "material": "FIRE_CAPE"
+      }
+    ]
+  },
+  {
+    "id": 24224,
+    "name": "Infernal cape (l)",
+    "male": {
+      "models": [
+        33103
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "female": {
+      "models": [
+        33111
+      ],
+      "textures": [
+        59
+      ],
+      "missingModels": []
+    },
+    "surfaces": [
+      {
+        "textureId": 59,
+        "material": "INFERNAL_CAPE"
+      }
+    ]
+  }
+]

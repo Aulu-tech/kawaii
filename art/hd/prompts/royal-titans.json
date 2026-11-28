@@ -1,0 +1,16 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "file": "royal-titans-pearl-frost.png",
+      "prompt": "Use case: stylized-concept. Original seamless square 1024x1024 opaque game albedo for an elegant cute storybook frost titan and icy cavern. Broad softly faceted glacial ice in pale blue, seafoam and cool lavender, restrained small ivory frost fern markings and delicate crystalline veins. Clear creamy pearl edges against medium blue-lavender faces, darker periwinkle crevices, strong legible highlights at small game scale. Moderate detail, broad surfaces, no dense repeated snowflake symbols, no glitter, no text, no hearts, no character, no perspective, no rendered material sphere. Front-on edge-to-edge flat texture, even diffuse light without directional shadows. All four edges tile seamlessly. Fully opaque.",
+      "source": "art/hd/royal-titans-pearl-frost.png"
+    },
+    {
+      "file": "royal-titans-rose-basalt.png",
+      "prompt": "Use case: stylized-concept. Original seamless square 1024x1024 opaque game albedo for a cute storybook fire titan and warm cave stone. Broad irregular rounded volcanic stone facets, muted raspberry rose faces, warm coral-peach bevels, small smooth amber mineral veins, deep mulberry cracks. Clearly visible ivory-peach edge highlights contrast with richer dusty rose and mauve faces. Restrained low-detail hand-painted game artwork, balanced natural stone, no lava pools, no flames, no glow, no glitter, no hearts, no ornaments, no text, no regular brick grid, no character or sphere. Flat front-on edge-to-edge surface, uniform diffuse lighting, no directional shadows. Seamless on all four edges. Fully opaque.",
+      "source": "art/hd/royal-titans-rose-basalt.png"
+    }
+  ],
+  "pathBase": "repository root"
+}

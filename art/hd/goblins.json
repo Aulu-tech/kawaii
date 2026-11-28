@@ -1,0 +1,428 @@
+[
+  {
+    "id": 655,
+    "gameval": "GOBLIN_RED_SOLDIER_2",
+    "skinColors": [
+      10772,
+      10782
+    ],
+    "clothColors": [
+      916
+    ]
+  },
+  {
+    "id": 656,
+    "gameval": "GOBLIN_RED_SOLDIER_3",
+    "skinColors": [
+      16685,
+      16689
+    ],
+    "clothColors": [
+      912,
+      916
+    ]
+  },
+  {
+    "id": 657,
+    "gameval": "GOBLIN_RED_SOLDIER_4",
+    "skinColors": [
+      10772,
+      10782
+    ],
+    "clothColors": [
+      916
+    ]
+  },
+  {
+    "id": 658,
+    "gameval": "GOBLIN_RED_SOLDIER_5",
+    "skinColors": [
+      10132,
+      10136
+    ],
+    "clothColors": [
+      912,
+      916
+    ]
+  },
+  {
+    "id": 659,
+    "gameval": "GOBLIN_RED_SOLDIER_6",
+    "skinColors": [
+      10782
+    ],
+    "clothColors": [
+      912,
+      916
+    ]
+  },
+  {
+    "id": 660,
+    "gameval": "GOBLIN_RED_SOLDIER_7",
+    "skinColors": [
+      9767,
+      9891
+    ],
+    "clothColors": [
+      912,
+      916
+    ]
+  },
+  {
+    "id": 661,
+    "gameval": "GOBLIN_RED_SOLDIER_8",
+    "skinColors": [
+      14656,
+      14771
+    ],
+    "clothColors": [
+      916
+    ]
+  },
+  {
+    "id": 662,
+    "gameval": "GOBLIN_GREEN_SOLDIER_2",
+    "skinColors": [
+      10772,
+      10782
+    ],
+    "clothColors": [
+      22414
+    ]
+  },
+  {
+    "id": 663,
+    "gameval": "GOBLIN_GREEN_SOLDIER_3",
+    "skinColors": [
+      10782
+    ],
+    "clothColors": [
+      22410,
+      22414
+    ]
+  },
+  {
+    "id": 664,
+    "gameval": "GOBLIN_GREEN_SOLDIER_4",
+    "skinColors": [
+      10772,
+      10782
+    ],
+    "clothColors": [
+      22414
+    ]
+  },
+  {
+    "id": 665,
+    "gameval": "GOBLIN_GREEN_SOLDIER_5",
+    "skinColors": [
+      10132,
+      10136
+    ],
+    "clothColors": [
+      22410,
+      22414
+    ]
+  },
+  {
+    "id": 666,
+    "gameval": "GOBLIN_GREEN_SOLDIER_6",
+    "skinColors": [
+      10782
+    ],
+    "clothColors": [
+      22410,
+      22414
+    ]
+  },
+  {
+    "id": 667,
+    "gameval": "GOBLIN_GREEN_SOLDIER_7",
+    "skinColors": [
+      9767,
+      9891
+    ],
+    "clothColors": [
+      22410,
+      22414
+    ]
+  },
+  {
+    "id": 668,
+    "gameval": "GOBLIN_GREEN_SOLDIER_8",
+    "skinColors": [
+      14656,
+      14771
+    ],
+    "clothColors": [
+      22414
+    ]
+  },
+  {
+    "id": 3029,
+    "gameval": "GOBLIN_UNARMED_MELEE_1",
+    "skinColors": [
+      11941,
+      12060
+    ],
+    "clothColors": [
+      6323,
+      6331
+    ]
+  },
+  {
+    "id": 3030,
+    "gameval": "GOBLIN_UNARMED_MELEE_2",
+    "skinColors": [
+      16685,
+      16805
+    ],
+    "clothColors": [
+      6331
+    ]
+  },
+  {
+    "id": 3031,
+    "gameval": "GOBLIN_UNARMED_MELEE_3",
+    "skinColors": [
+      11941,
+      12060
+    ],
+    "clothColors": [
+      6038
+    ]
+  },
+  {
+    "id": 3032,
+    "gameval": "GOBLIN_UNARMED_MELEE_4",
+    "skinColors": [
+      17839,
+      17959
+    ],
+    "clothColors": [
+      6323,
+      6331
+    ]
+  },
+  {
+    "id": 3033,
+    "gameval": "GOBLIN_UNARMED_MELEE_5",
+    "skinColors": [
+      14656,
+      14775
+    ],
+    "clothColors": [
+      6331
+    ]
+  },
+  {
+    "id": 3034,
+    "gameval": "GOBLIN_UNARMED_MELEE_6",
+    "skinColors": [
+      13093,
+      13212
+    ],
+    "clothColors": []
+  },
+  {
+    "id": 3035,
+    "gameval": "GOBLIN_UNARMED_MELEE_7",
+    "skinColors": [
+      11941,
+      12060
+    ],
+    "clothColors": [
+      6038
+    ]
+  },
+  {
+    "id": 3036,
+    "gameval": "GOBLIN_UNARMED_MELEE_8",
+    "skinColors": [
+      11817,
+      11941,
+      12060,
+      12065
+    ],
+    "clothColors": []
+  },
+  {
+    "id": 3037,
+    "gameval": "GOBLIN_UNARMED_MELEE_IN_1",
+    "skinColors": [
+      11941,
+      12060
+    ],
+    "clothColors": [
+      6323,
+      6331
+    ]
+  },
+  {
+    "id": 3038,
+    "gameval": "GOBLIN_UNARMED_MELEE_IN_2",
+    "skinColors": [
+      16685,
+      16805
+    ],
+    "clothColors": [
+      6331
+    ]
+  },
+  {
+    "id": 3039,
+    "gameval": "GOBLIN_UNARMED_MELEE_IN_3",
+    "skinColors": [
+      11941,
+      12060
+    ],
+    "clothColors": [
+      6038
+    ]
+  },
+  {
+    "id": 3040,
+    "gameval": "GOBLIN_UNARMED_MELEE_IN_4",
+    "skinColors": [
+      17839,
+      17959
+    ],
+    "clothColors": [
+      6323,
+      6331
+    ]
+  },
+  {
+    "id": 3041,
+    "gameval": "GOBLIN_UNARMED_MELEE_IN_5",
+    "skinColors": [
+      14656,
+      14775
+    ],
+    "clothColors": [
+      6331
+    ]
+  },
+  {
+    "id": 3042,
+    "gameval": "GOBLIN_UNARMED_MELEE_IN_6",
+    "skinColors": [
+      13093,
+      13212
+    ],
+    "clothColors": []
+  },
+  {
+    "id": 3043,
+    "gameval": "GOBLIN_UNARMED_MELEE_IN_7",
+    "skinColors": [
+      11941,
+      12060
+    ],
+    "clothColors": [
+      6038
+    ]
+  },
+  {
+    "id": 3044,
+    "gameval": "GOBLIN_UNARMED_MELEE_IN_8",
+    "skinColors": [
+      11817,
+      11941,
+      12060,
+      12065
+    ],
+    "clothColors": []
+  },
+  {
+    "id": 3045,
+    "gameval": "GOBLIN_ARMED",
+    "skinColors": [
+      11941,
+      12060
+    ],
+    "clothColors": [
+      6323,
+      6331
+    ]
+  },
+  {
+    "id": 3046,
+    "gameval": "GOBLIN_HELMET",
+    "skinColors": [
+      11941,
+      12060
+    ],
+    "clothColors": [
+      6331
+    ]
+  },
+  {
+    "id": 3047,
+    "gameval": "GOBLIN_RED_SOLDIER_1",
+    "skinColors": [
+      9891,
+      10010
+    ],
+    "clothColors": [
+      2974
+    ]
+  },
+  {
+    "id": 3048,
+    "gameval": "GOBLIN_GREEN_SOLDIER_1",
+    "skinColors": [
+      9891,
+      10010
+    ],
+    "clothColors": [
+      25121
+    ]
+  },
+  {
+    "id": 3051,
+    "gameval": "GOBLIN_ARMED_MELEE_1",
+    "skinColors": [
+      10140,
+      10142
+    ],
+    "clothColors": [
+      6323,
+      6331
+    ]
+  },
+  {
+    "id": 3052,
+    "gameval": "GOBLIN_ARMED_MELEE_2",
+    "skinColors": [
+      12469,
+      12473,
+      12589,
+      12593
+    ],
+    "clothColors": []
+  },
+  {
+    "id": 3053,
+    "gameval": "GOBLIN_ARMED_MELEE_3",
+    "skinColors": [
+      14629,
+      14637
+    ],
+    "clothColors": [
+      6323,
+      6331
+    ]
+  },
+  {
+    "id": 3054,
+    "gameval": "GOBLIN_ARMED_MELEE_4",
+    "skinColors": [
+      13493,
+      13501
+    ],
+    "clothColors": [
+      6331
+    ]
+  }
+]

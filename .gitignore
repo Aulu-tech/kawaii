@@ -1,0 +1,17 @@
+.gradle/
+build/
+.idea/
+*.iml
+.DS_Store
+
+# Local files are not part of a source checkout.
+*.log
+.env
+.env.*
+.runelite/
+.kawaii-tools/
+.codex/
+.agents/
+__pycache__/
+credentials.properties
+credentials.json

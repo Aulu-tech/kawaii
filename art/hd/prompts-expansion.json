@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-13",
+  "assets": {
+    "storybook-wool.png": {
+      "prompt": "Use case: stylized-concept. Production seamless albedo tile for Kawaii, a cozy hand-painted storybook RuneScape overhaul. One square fully filled edge to edge with ivory sheep fleece: small rounded overlapping wool curls, softly painted broad readable forms, cream and warm pearl highlights with subtle lavender-grey creases. Low relief, modest contrast, not fluffy photographic hair, no deep black gaps. A surface material swatch, NOT an animal, body, face, or scene. Flat orthographic, neutral uniform illumination, opaque, no cast shadows, perspective, vignette, text, border or fog. Opposite edges wrap seamlessly horizontally and vertically. Square 1024x1024.",
+      "mode": "Built-in image_gen",
+      "status": "Generated surface; logged-in appearance, seams and scale pending."
+    },
+    "storybook-fur.png": {
+      "prompt": "Use case: stylized-concept. Original production game surface for Kawaii, a cute storybook RuneScape redesign. One seamless square albedo tile of SHORT soft creature fur, an even field of tiny curved brush-painted tufts following a gentle downward flow. Near-neutral warm ivory and pearl grey, low contrast so existing creature coat colors can multiply the texture. Fine restrained strokes with larger softly grouped shapes readable in a low-poly game. NOT fleece curls, scales, leaves or feathers. No animal, face, eyes, spots, patches, limbs or scenery. Flat orthographic surface, neutral even light, fully opaque, no shadow gradient, vignette, frame, text or fog. Exact edge-to-edge repeat on both axes. Square 1024x1024.",
+      "mode": "Built-in image_gen",
+      "status": "Generated surface; logged-in appearance, seams and scale pending."
+    },
+    "storybook-feathers.png": {
+      "prompt": "Use case: stylized-concept. Original production albedo texture for Kawaii, a storybook RuneScape makeover. One seamless square surface tile of soft overlapping small chicken plumage feathers, short rounded scalloped forms with softly painted central shafts and a few fine barbs. Neutral warm ivory and pearl gray, restrained pale blush only, clear hand-painted forms, modest contrast; designed to retain a creature's original colors through multiply tint. Flat evenly lit material swatch, edge-to-edge feathers. No bird, animal face, wing silhouette, body, scenery, text, border, cast shadows, gradient or fog. Fully opaque. Must tile seamlessly on all opposite edges. Square 1024x1024.",
+      "mode": "Built-in image_gen",
+      "status": "Generated surface; logged-in appearance, seams and scale pending."
+    },
+    "storybook-fire-cape.png": {
+      "prompt": "Use case: stylized-concept. One production seamless square albedo tile for the FIRE CAPE in Kawaii, a cute hand-painted storybook RuneScape makeover. A full-frame flowing repeating pattern of rounded peach-gold molten flame tongues and tiny warm cream ember sparks over rich coral and dusty raspberry. Clearly fire-themed and warm orange-peach in overall appearance, medium contrast, softer curved flame tips and polished illustrated shapes, very subtle occasional heart-shaped ember integrated naturally. No rainbow, neon, black volcanic rocks, realistic smoke, bloom or photographic noise. This is the SURFACE TEXTURE ONLY, no cape silhouette, character, garment edges, border, perspective, scenery or text. Fully opaque, uniform illumination, no vignette, no fog. Seamless repeat along both axes, especially vertical for scrolling texture animation. Square 1024x1024.",
+      "mode": "Built-in image_gen",
+      "status": "Generated surface; logged-in appearance, seams and scale pending."
+    },
+    "storybook-infernal-cape.png": {
+      "prompt": "Use case: stylized-concept. Original production seamless square albedo material for the INFERNAL CAPE in Kawaii, a hand-painted storybook RuneScape redesign. Full image filled with broad irregular rounded dark plum volcanic islands surrounded by clear glowing-looking coral-pink and peach-gold molten fissures. Rich plum and wine rock with soft mauve facets, warm orange-peach fissure edges and pale pink inner lava. Readable distinctive volcanic/lava pattern, deeper and darker than a fire cape; friendly smooth storybook shapes, occasional tiny four-point ember, restrained hand-painted detail. No glow blur or bloom, no scene lighting. SURFACE TEXTURE ONLY, no cape outline or character, border, objects, text, perspective, vignette, fog or transparency. All edges seamless for a scrolling tiled texture. Square 1024x1024.",
+      "mode": "Built-in image_gen",
+      "status": "Generated surface; logged-in appearance, seams and scale pending."
+    },
+    "storybook-frost.png": {
+      "prompt": "Use case: stylized-concept. Production original seamless square albedo surface tile for the FROZEN ABYSSAL WHIP in Kawaii, a cute storybook RuneScape redesign. Smooth magical frost with a soft powder-blue base, broad icy mint and pale lilac facets, fine pearl-white crystalline seams and sparse tiny elegant snowflake-like four-point stars. Clean painted game texture, cool and clearly ice-themed, restrained contrast, readable smooth shapes at tiny game scale. Not rocky, metallic, fur or fabric. Surface texture ONLY: no whip, weapon, animal, garment silhouette, scene or UI. Flat uniform light, opaque, no bevel border, vignette, cast shadow, bloom blur, fog, text or gradient. Seamlessly repeating all opposite edges. Square 1024x1024.",
+      "mode": "Built-in image_gen",
+      "status": "Generated surface; logged-in appearance, seams and scale pending."
+    },
+    "storybook-ceramic.png": {
+      "prompt": "Use case: stylized-concept. Production seamless square albedo tile for Kawaii, a cozy storybook RuneScape texture redesign. A floor of gently rounded glazed ceramic square tiles in a tidy four-by-four grid, alternating warm cream and dusty blush pink with a few very pale sage tiles, narrow muted taupe grout, soft pearl glazed rims, subtle hand-painted brush detail. Readable large regular shapes, no ornate symbols, friendly cottage kitchen palette. Flat orthographic top-down evenly lit opaque material swatch edge to edge; no room, objects, perspective, lighting gradient, cast shadows, vignette, border, text or fog. Opposite edges repeat perfectly. Square 1024x1024.",
+      "mode": "Built-in image_gen",
+      "status": "Generated surface; logged-in appearance, seams and scale pending."
+    }
+  }
+}

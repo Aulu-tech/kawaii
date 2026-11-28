@@ -1,0 +1,6356 @@
+[
+  {
+    "id": 1065,
+    "name": "Green d'hide vambraces",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 1067,
+    "name": "Iron platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 1069,
+    "name": "Steel platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 1071,
+    "name": "Mithril platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 1073,
+    "name": "Adamant platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 1075,
+    "name": "Bronze platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1077,
+    "name": "Black platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 1079,
+    "name": "Rune platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 1081,
+    "name": "Iron plateskirt",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1083,
+    "name": "Steel plateskirt",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1085,
+    "name": "Mithril plateskirt",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1087,
+    "name": "Bronze plateskirt",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 1089,
+    "name": "Black plateskirt",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1091,
+    "name": "Adamant plateskirt",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1093,
+    "name": "Rune plateskirt",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1099,
+    "name": "Green d'hide chaps",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 1101,
+    "name": "Iron chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 1103,
+    "name": "Bronze chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1105,
+    "name": "Steel chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 1107,
+    "name": "Black chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 1109,
+    "name": "Mithril chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 1111,
+    "name": "Adamant chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 1113,
+    "name": "Rune chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 1115,
+    "name": "Iron platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 1117,
+    "name": "Bronze platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1119,
+    "name": "Steel platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 1121,
+    "name": "Mithril platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 1123,
+    "name": "Adamant platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 1125,
+    "name": "Black platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 1127,
+    "name": "Rune platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 1135,
+    "name": "Green d'hide body",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 1137,
+    "name": "Iron med helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1139,
+    "name": "Bronze med helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 1141,
+    "name": "Steel med helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1143,
+    "name": "Mithril med helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1145,
+    "name": "Adamant med helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1147,
+    "name": "Rune med helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1149,
+    "name": "Dragon med helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 1151,
+    "name": "Black med helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1153,
+    "name": "Iron full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1155,
+    "name": "Bronze full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 1157,
+    "name": "Steel full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1159,
+    "name": "Mithril full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1161,
+    "name": "Adamant full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1163,
+    "name": "Rune full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1165,
+    "name": "Black full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1173,
+    "name": "Bronze sq shield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 1175,
+    "name": "Iron sq shield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1177,
+    "name": "Steel sq shield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1179,
+    "name": "Black sq shield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1181,
+    "name": "Mithril sq shield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1183,
+    "name": "Adamant sq shield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1185,
+    "name": "Rune sq shield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1187,
+    "name": "Dragon sq shield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 1189,
+    "name": "Bronze kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 1191,
+    "name": "Iron kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1193,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1195,
+    "name": "Black kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1197,
+    "name": "Mithril kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1199,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 1201,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2487,
+    "name": "Blue d'hide vambraces",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2489,
+    "name": "Red d'hide vambraces",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2491,
+    "name": "Black d'hide vambraces",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 2493,
+    "name": "Blue d'hide chaps",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2495,
+    "name": "Red d'hide chaps",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2497,
+    "name": "Black d'hide chaps",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 2499,
+    "name": "Blue d'hide body",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 2501,
+    "name": "Red d'hide body",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 2503,
+    "name": "Black d'hide body",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 2583,
+    "name": "Black platebody (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2585,
+    "name": "Black platelegs (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2587,
+    "name": "Black full helm (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2589,
+    "name": "Black kiteshield (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2591,
+    "name": "Black platebody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2593,
+    "name": "Black platelegs (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2595,
+    "name": "Black full helm (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2597,
+    "name": "Black kiteshield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2599,
+    "name": "Adamant platebody (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 2601,
+    "name": "Adamant platelegs (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 2603,
+    "name": "Adamant kiteshield (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2605,
+    "name": "Adamant full helm (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2607,
+    "name": "Adamant platebody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 2609,
+    "name": "Adamant platelegs (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 2611,
+    "name": "Adamant kiteshield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2613,
+    "name": "Adamant full helm (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2615,
+    "name": "Rune platebody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2617,
+    "name": "Rune platelegs (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2619,
+    "name": "Rune full helm (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2621,
+    "name": "Rune kiteshield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2623,
+    "name": "Rune platebody (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2625,
+    "name": "Rune platelegs (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2627,
+    "name": "Rune full helm (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2629,
+    "name": "Rune kiteshield (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 2653,
+    "name": "Zamorak platebody",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2655,
+    "name": "Zamorak platelegs",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 2657,
+    "name": "Zamorak full helm",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2659,
+    "name": "Zamorak kiteshield",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 2661,
+    "name": "Saradomin platebody",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2663,
+    "name": "Saradomin platelegs",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 2665,
+    "name": "Saradomin full helm",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2667,
+    "name": "Saradomin kiteshield",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 2669,
+    "name": "Guthix platebody",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 2671,
+    "name": "Guthix platelegs",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 2673,
+    "name": "Guthix full helm",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 2675,
+    "name": "Guthix kiteshield",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 3140,
+    "name": "Dragon chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 3472,
+    "name": "Black plateskirt (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 3473,
+    "name": "Black plateskirt (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 3474,
+    "name": "Adamant plateskirt (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 3475,
+    "name": "Adamant plateskirt (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 3476,
+    "name": "Rune plateskirt (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 3477,
+    "name": "Rune plateskirt (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 3478,
+    "name": "Zamorak plateskirt",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 3479,
+    "name": "Saradomin plateskirt",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 3480,
+    "name": "Guthix plateskirt",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 4087,
+    "name": "Dragon platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4089,
+    "name": "Mystic hat",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4091,
+    "name": "Mystic robe top",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4093,
+    "name": "Mystic robe bottom",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4095,
+    "name": "Mystic gloves",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4097,
+    "name": "Mystic boots",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4099,
+    "name": "Mystic hat (dark)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4101,
+    "name": "Mystic robe top (dark)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4103,
+    "name": "Mystic robe bottom (dark)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4105,
+    "name": "Mystic gloves (dark)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4107,
+    "name": "Mystic boots (dark)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4109,
+    "name": "Mystic hat (light)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4111,
+    "name": "Mystic robe top (light)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4113,
+    "name": "Mystic robe bottom (light)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4115,
+    "name": "Mystic gloves (light)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4117,
+    "name": "Mystic boots (light)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4119,
+    "name": "Bronze boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4121,
+    "name": "Iron boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4123,
+    "name": "Steel boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4125,
+    "name": "Black boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4127,
+    "name": "Mithril boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4129,
+    "name": "Adamant boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4131,
+    "name": "Rune boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4585,
+    "name": "Dragon plateskirt",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 4712,
+    "name": "Ahrim's robetop",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4714,
+    "name": "Ahrim's robeskirt",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 4716,
+    "name": "Dharok's helm",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4720,
+    "name": "Dharok's platebody",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4722,
+    "name": "Dharok's platelegs",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4724,
+    "name": "Guthan's helm",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4728,
+    "name": "Guthan's platebody",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4730,
+    "name": "Guthan's chainskirt",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4732,
+    "name": "Karil's coif",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4736,
+    "name": "Karil's leathertop",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 4738,
+    "name": "Karil's leatherskirt",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4745,
+    "name": "Torag's helm",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4749,
+    "name": "Torag's platebody",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4751,
+    "name": "Torag's platelegs",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 4753,
+    "name": "Verac's helm",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4757,
+    "name": "Verac's brassard",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4759,
+    "name": "Verac's plateskirt",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4868,
+    "name": "Ahrim's robetop 100",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4869,
+    "name": "Ahrim's robetop 75",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4870,
+    "name": "Ahrim's robetop 50",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4871,
+    "name": "Ahrim's robetop 25",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4872,
+    "name": "Ahrim's robetop 0",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 4874,
+    "name": "Ahrim's robeskirt 100",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 4875,
+    "name": "Ahrim's robeskirt 75",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 4876,
+    "name": "Ahrim's robeskirt 50",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 4877,
+    "name": "Ahrim's robeskirt 25",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 4878,
+    "name": "Ahrim's robeskirt 0",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 4880,
+    "name": "Dharok's helm 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4881,
+    "name": "Dharok's helm 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4882,
+    "name": "Dharok's helm 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4883,
+    "name": "Dharok's helm 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4884,
+    "name": "Dharok's helm 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4892,
+    "name": "Dharok's platebody 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4893,
+    "name": "Dharok's platebody 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4894,
+    "name": "Dharok's platebody 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4895,
+    "name": "Dharok's platebody 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4896,
+    "name": "Dharok's platebody 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4898,
+    "name": "Dharok's platelegs 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4899,
+    "name": "Dharok's platelegs 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4900,
+    "name": "Dharok's platelegs 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4901,
+    "name": "Dharok's platelegs 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4902,
+    "name": "Dharok's platelegs 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4904,
+    "name": "Guthan's helm 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4905,
+    "name": "Guthan's helm 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4906,
+    "name": "Guthan's helm 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4907,
+    "name": "Guthan's helm 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4908,
+    "name": "Guthan's helm 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4916,
+    "name": "Guthan's platebody 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4917,
+    "name": "Guthan's platebody 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4918,
+    "name": "Guthan's platebody 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4919,
+    "name": "Guthan's platebody 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4920,
+    "name": "Guthan's platebody 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4922,
+    "name": "Guthan's chainskirt 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4923,
+    "name": "Guthan's chainskirt 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4924,
+    "name": "Guthan's chainskirt 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4925,
+    "name": "Guthan's chainskirt 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4926,
+    "name": "Guthan's chainskirt 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4928,
+    "name": "Karil's coif 100",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4929,
+    "name": "Karil's coif 75",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4930,
+    "name": "Karil's coif 50",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4931,
+    "name": "Karil's coif 25",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4932,
+    "name": "Karil's coif 0",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4940,
+    "name": "Karil's leathertop 100",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 4941,
+    "name": "Karil's leathertop 75",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 4942,
+    "name": "Karil's leathertop 50",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 4943,
+    "name": "Karil's leathertop 25",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 4944,
+    "name": "Karil's leathertop 0",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 4946,
+    "name": "Karil's leatherskirt 100",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4947,
+    "name": "Karil's leatherskirt 75",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4948,
+    "name": "Karil's leatherskirt 50",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4949,
+    "name": "Karil's leatherskirt 25",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4950,
+    "name": "Karil's leatherskirt 0",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4952,
+    "name": "Torag's helm 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4953,
+    "name": "Torag's helm 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4954,
+    "name": "Torag's helm 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4955,
+    "name": "Torag's helm 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4956,
+    "name": "Torag's helm 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4964,
+    "name": "Torag's platebody 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4965,
+    "name": "Torag's platebody 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4966,
+    "name": "Torag's platebody 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4967,
+    "name": "Torag's platebody 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4968,
+    "name": "Torag's platebody 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 4970,
+    "name": "Torag's platelegs 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 4971,
+    "name": "Torag's platelegs 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 4972,
+    "name": "Torag's platelegs 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 4973,
+    "name": "Torag's platelegs 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 4974,
+    "name": "Torag's platelegs 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 4976,
+    "name": "Verac's helm 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4977,
+    "name": "Verac's helm 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4978,
+    "name": "Verac's helm 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4979,
+    "name": "Verac's helm 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4980,
+    "name": "Verac's helm 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4988,
+    "name": "Verac's brassard 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4989,
+    "name": "Verac's brassard 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4990,
+    "name": "Verac's brassard 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4991,
+    "name": "Verac's brassard 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4992,
+    "name": "Verac's brassard 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4994,
+    "name": "Verac's plateskirt 100",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4995,
+    "name": "Verac's plateskirt 75",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4996,
+    "name": "Verac's plateskirt 50",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4997,
+    "name": "Verac's plateskirt 25",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 4998,
+    "name": "Verac's plateskirt 0",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 7370,
+    "name": "Green d'hide body (g)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 7372,
+    "name": "Green d'hide body (t)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 7374,
+    "name": "Blue d'hide body (g)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 7376,
+    "name": "Blue d'hide body (t)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 7378,
+    "name": "Green d'hide chaps (g)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 7380,
+    "name": "Green d'hide chaps (t)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 7382,
+    "name": "Blue d'hide chaps (g)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 7384,
+    "name": "Blue d'hide chaps (t)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 8714,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8716,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8718,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8720,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8722,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8724,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8726,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8728,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8730,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8732,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8734,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8736,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8738,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8740,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8742,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8744,
+    "name": "Rune kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8746,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8748,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8750,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8752,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8754,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8756,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8758,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8760,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8762,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8764,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8766,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8768,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8770,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8772,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8774,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8776,
+    "name": "Steel kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 8839,
+    "name": "Void knight top",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 8840,
+    "name": "Void knight robe",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT"
+    ]
+  },
+  {
+    "id": 8842,
+    "name": "Void knight gloves",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 11335,
+    "name": "Dragon full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 11663,
+    "name": "Void mage helm",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 11664,
+    "name": "Void ranger helm",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 11665,
+    "name": "Void melee helm",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_PARCHMENT"
+    ]
+  },
+  {
+    "id": 11826,
+    "name": "Armadyl helmet",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 11828,
+    "name": "Armadyl chestplate",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 11830,
+    "name": "Armadyl chainskirt",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 11832,
+    "name": "Bandos chestplate",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 11834,
+    "name": "Bandos tassets",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 11836,
+    "name": "Bandos boots",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 11840,
+    "name": "Dragon boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12205,
+    "name": "Bronze platebody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12207,
+    "name": "Bronze platelegs (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12209,
+    "name": "Bronze plateskirt (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12211,
+    "name": "Bronze full helm (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12213,
+    "name": "Bronze kiteshield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12215,
+    "name": "Bronze platebody (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12217,
+    "name": "Bronze platelegs (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12219,
+    "name": "Bronze plateskirt (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12221,
+    "name": "Bronze full helm (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12223,
+    "name": "Bronze kiteshield (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12225,
+    "name": "Iron platebody (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 12227,
+    "name": "Iron platelegs (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 12229,
+    "name": "Iron plateskirt (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12231,
+    "name": "Iron full helm (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12233,
+    "name": "Iron kiteshield (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12235,
+    "name": "Iron platebody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 12237,
+    "name": "Iron platelegs (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 12239,
+    "name": "Iron plateskirt (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12241,
+    "name": "Iron full helm (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12243,
+    "name": "Iron kiteshield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12277,
+    "name": "Mithril platebody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12279,
+    "name": "Mithril platelegs (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 12281,
+    "name": "Mithril kiteshield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12283,
+    "name": "Mithril full helm (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12285,
+    "name": "Mithril plateskirt (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12287,
+    "name": "Mithril platebody (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12289,
+    "name": "Mithril platelegs (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 12291,
+    "name": "Mithril kiteshield (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12293,
+    "name": "Mithril full helm (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12295,
+    "name": "Mithril plateskirt (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12327,
+    "name": "Red d'hide body (g)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12329,
+    "name": "Red d'hide chaps (g)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12331,
+    "name": "Red d'hide body (t)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12333,
+    "name": "Red d'hide chaps (t)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12381,
+    "name": "Black d'hide body (g)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12383,
+    "name": "Black d'hide chaps (g)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 12385,
+    "name": "Black d'hide body (t)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12387,
+    "name": "Black d'hide chaps (t)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 12414,
+    "name": "Dragon chainbody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12415,
+    "name": "Dragon platelegs (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 12416,
+    "name": "Dragon plateskirt (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12417,
+    "name": "Dragon full helm (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12418,
+    "name": "Dragon sq shield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 12460,
+    "name": "Ancient platebody",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12462,
+    "name": "Ancient platelegs",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12464,
+    "name": "Ancient plateskirt",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 12466,
+    "name": "Ancient full helm",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 12468,
+    "name": "Ancient kiteshield",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 12470,
+    "name": "Armadyl platebody",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12472,
+    "name": "Armadyl platelegs",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12474,
+    "name": "Armadyl plateskirt",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12476,
+    "name": "Armadyl full helm",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12478,
+    "name": "Armadyl kiteshield",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12480,
+    "name": "Bandos platebody",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12482,
+    "name": "Bandos platelegs",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 12484,
+    "name": "Bandos plateskirt",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12486,
+    "name": "Bandos full helm",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 12488,
+    "name": "Bandos kiteshield",
+    "family": "God rune",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 13072,
+    "name": "Elite void top",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 13073,
+    "name": "Elite void robe",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 20169,
+    "name": "Steel platebody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 20172,
+    "name": "Steel platelegs (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 20175,
+    "name": "Steel plateskirt (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20178,
+    "name": "Steel full helm (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20181,
+    "name": "Steel kiteshield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20184,
+    "name": "Steel platebody (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 20187,
+    "name": "Steel platelegs (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 20190,
+    "name": "Steel plateskirt (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20193,
+    "name": "Steel full helm (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20196,
+    "name": "Steel kiteshield (t)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20415,
+    "name": "Adamant platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 20416,
+    "name": "Adamant platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 20417,
+    "name": "Blue d'hide body",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 20418,
+    "name": "Blue d'hide chaps",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 20421,
+    "name": "Rune platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 20422,
+    "name": "Rune platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 20423,
+    "name": "Black d'hide body",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 20424,
+    "name": "Black d'hide chaps",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 20425,
+    "name": "Mystic robe top",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20426,
+    "name": "Mystic robe bottom",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20428,
+    "name": "Dragon chainbody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 20429,
+    "name": "Dragon platelegs",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20561,
+    "name": "Adamant full helm",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20562,
+    "name": "Mystic hat",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20566,
+    "name": "Red d'hide body",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 20567,
+    "name": "Red d'hide chaps",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 20579,
+    "name": "Mystic boots",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 20598,
+    "name": "Ahrim's robetop",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 20599,
+    "name": "Ahrim's robeskirt",
+    "family": "Barrows cloth",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 21018,
+    "name": "Ancestral hat",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 21021,
+    "name": "Ancestral robe top",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 21024,
+    "name": "Ancestral robe bottom",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 21892,
+    "name": "Dragon platebody",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 21895,
+    "name": "Dragon kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22127,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22129,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22131,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22133,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22135,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22137,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22139,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22141,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22143,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22145,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22147,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22149,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22151,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22153,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22155,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22157,
+    "name": "Adamant kiteshield",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22234,
+    "name": "Dragon boots (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 22242,
+    "name": "Dragon platebody (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 22244,
+    "name": "Dragon kiteshield (g)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22275,
+    "name": "Green d'hide shield",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22278,
+    "name": "Blue d'hide shield",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22281,
+    "name": "Red d'hide shield",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22284,
+    "name": "Black d'hide shield",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22326,
+    "name": "Justiciar faceguard",
+    "family": "Justiciar",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 22327,
+    "name": "Justiciar chestguard",
+    "family": "Justiciar",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 22328,
+    "name": "Justiciar legguards",
+    "family": "Justiciar",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 23047,
+    "name": "Mystic hat (dusk)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23050,
+    "name": "Mystic robe top (dusk)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23053,
+    "name": "Mystic robe bottom (dusk)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23056,
+    "name": "Mystic gloves (dusk)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23059,
+    "name": "Mystic boots (dusk)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 23209,
+    "name": "Rune platebody (h1)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23212,
+    "name": "Rune platebody (h2)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23215,
+    "name": "Rune platebody (h3)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23218,
+    "name": "Rune platebody (h4)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23221,
+    "name": "Rune platebody (h5)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23366,
+    "name": "Black platebody (h1)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23369,
+    "name": "Black platebody (h2)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23372,
+    "name": "Black platebody (h3)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23375,
+    "name": "Black platebody (h4)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23378,
+    "name": "Black platebody (h5)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23392,
+    "name": "Adamant platebody (h1)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23395,
+    "name": "Adamant platebody (h2)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23398,
+    "name": "Adamant platebody (h3)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23401,
+    "name": "Adamant platebody (h4)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23404,
+    "name": "Adamant platebody (h5)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23632,
+    "name": "Karil's leathertop",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 23633,
+    "name": "Dharok's platelegs",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 23634,
+    "name": "Torag's platelegs",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 23635,
+    "name": "Verac's plateskirt",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 23636,
+    "name": "Verac's helm",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 23637,
+    "name": "Torag's helm",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 23638,
+    "name": "Guthan's helm",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 23639,
+    "name": "Dharok's helm",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 23646,
+    "name": "Bandos tassets",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 23971,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 23973,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 23975,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 23977,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 23979,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 23981,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 24177,
+    "name": "Void knight top (l)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 24178,
+    "name": "Elite void top (l)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 24179,
+    "name": "Void knight robe (l)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT"
+    ]
+  },
+  {
+    "id": 24180,
+    "name": "Elite void robe (l)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 24182,
+    "name": "Void knight gloves (l)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 24183,
+    "name": "Void mage helm (l)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 24184,
+    "name": "Void ranger helm (l)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 24185,
+    "name": "Void melee helm (l)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_PARCHMENT"
+    ]
+  },
+  {
+    "id": 24419,
+    "name": "Inquisitor's great helm",
+    "family": "Inquisitor",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 24420,
+    "name": "Inquisitor's hauberk",
+    "family": "Inquisitor",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 24421,
+    "name": "Inquisitor's plateskirt",
+    "family": "Inquisitor",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 24664,
+    "name": "Twisted ancestral hat",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 24666,
+    "name": "Twisted ancestral robe top",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 24668,
+    "name": "Twisted ancestral robe bottom",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 25493,
+    "name": "Black d'hide chaps (beta)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 25494,
+    "name": "Black d'hide vambraces (beta)",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 25515,
+    "name": "Dharok's platebody",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 25518,
+    "name": "Ancestral hat",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 26241,
+    "name": "Virtus mask",
+    "family": "Mage robes",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 26243,
+    "name": "Virtus robe top",
+    "family": "Mage robes",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 26245,
+    "name": "Virtus robe bottom",
+    "family": "Mage robes",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 26382,
+    "name": "Torva full helm",
+    "family": "Torva",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 26384,
+    "name": "Torva platebody",
+    "family": "Torva",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 26386,
+    "name": "Torva platelegs",
+    "family": "Torva",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 26463,
+    "name": "Void knight top (or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26465,
+    "name": "Void knight robe (or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26467,
+    "name": "Void knight gloves (or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26469,
+    "name": "Elite void top (or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26471,
+    "name": "Elite void robe (or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26473,
+    "name": "Void mage helm (or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26475,
+    "name": "Void ranger helm (or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26477,
+    "name": "Void melee helm (or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26531,
+    "name": "Mystic hat (or)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26533,
+    "name": "Mystic robe top (or)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 26535,
+    "name": "Mystic robe bottom (or)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26537,
+    "name": "Mystic gloves (or)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26539,
+    "name": "Mystic boots (or)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26714,
+    "name": "Armadyl helmet (or)",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26715,
+    "name": "Armadyl chestplate (or)",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 26716,
+    "name": "Armadyl chainskirt (or)",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE"
+    ]
+  },
+  {
+    "id": 26718,
+    "name": "Bandos chestplate (or)",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 26719,
+    "name": "Bandos tassets (or)",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 26720,
+    "name": "Bandos boots (or)",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 27000,
+    "name": "Void knight top (l)(or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27001,
+    "name": "Void knight robe (l)(or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27002,
+    "name": "Void knight gloves (l)(or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27003,
+    "name": "Elite void top (l)(or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27004,
+    "name": "Elite void robe (l)(or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27005,
+    "name": "Void mage helm (l)(or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27006,
+    "name": "Void ranger helm (l)(or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27007,
+    "name": "Void melee helm (l)(or)",
+    "family": "Void",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27158,
+    "name": "Mystic robe top (dark)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27159,
+    "name": "Mystic robe bottom (dark)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27160,
+    "name": "Mystic robe top (light)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27161,
+    "name": "Mystic robe bottom (light)",
+    "family": "Mystic",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27190,
+    "name": "Verac's brassard",
+    "family": "Barrows plate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 27193,
+    "name": "Ancestral robe top",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 27194,
+    "name": "Ancestral robe bottom",
+    "family": "Ancestral",
+    "materials": [
+      "KAWAII_GEAR_PARCHMENT",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 27195,
+    "name": "Inquisitor's great helm",
+    "family": "Inquisitor",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 27196,
+    "name": "Inquisitor's hauberk",
+    "family": "Inquisitor",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27197,
+    "name": "Inquisitor's plateskirt",
+    "family": "Inquisitor",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27226,
+    "name": "Masori mask",
+    "family": "Masori",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27229,
+    "name": "Masori body",
+    "family": "Masori",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 27232,
+    "name": "Masori chaps",
+    "family": "Masori",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27235,
+    "name": "Masori mask (f)",
+    "family": "Masori",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27238,
+    "name": "Masori body (f)",
+    "family": "Masori",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 27241,
+    "name": "Masori chaps (f)",
+    "family": "Masori",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27697,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27699,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27701,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27703,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27705,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27707,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27709,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27711,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27713,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27715,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27717,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27719,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27721,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27723,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27725,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27727,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27729,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27731,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27733,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27735,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27737,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27739,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27741,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27743,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27745,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27747,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27749,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27751,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27753,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27755,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27757,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27759,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27761,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27763,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27765,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27767,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27769,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27771,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27773,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27775,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27777,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27779,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_MINT",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 28055,
+    "name": "Dragon boots (cr)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 28057,
+    "name": "Dragon med helm (cr)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 28059,
+    "name": "Dragon sq shield (cr)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 28061,
+    "name": "Dragon platelegs (cr)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 28063,
+    "name": "Dragon plateskirt (cr)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 28065,
+    "name": "Dragon chainbody (cr)",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29004,
+    "name": "Eclipse Moon chestplate",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29007,
+    "name": "Eclipse Moon tassets",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29010,
+    "name": "Eclipse Moon helm",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29013,
+    "name": "Blue Moon chestplate",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29016,
+    "name": "Blue Moon tassets",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 29019,
+    "name": "Blue Moon helm",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29022,
+    "name": "Blood Moon chestplate",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29025,
+    "name": "Blood Moon tassets",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29028,
+    "name": "Blood Moon helm",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 29031,
+    "name": "Eclipse Moon chestplate",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29033,
+    "name": "Eclipse Moon tassets",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29035,
+    "name": "Eclipse Moon helm",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29037,
+    "name": "Blue Moon chestplate",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29039,
+    "name": "Blue Moon tassets",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 29041,
+    "name": "Blue Moon helm",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29043,
+    "name": "Blood Moon chestplate",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29045,
+    "name": "Blood Moon tassets",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29047,
+    "name": "Blood Moon helm",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 29049,
+    "name": "Eclipse Moon chestplate (broken)",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29052,
+    "name": "Eclipse Moon tassets (broken)",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29055,
+    "name": "Eclipse Moon helm (broken)",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29058,
+    "name": "Blue Moon chestplate (broken)",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29061,
+    "name": "Blue Moon tassets (broken)",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 29064,
+    "name": "Blue Moon helm (broken)",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29067,
+    "name": "Blood Moon chestplate (broken)",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29070,
+    "name": "Blood Moon tassets (broken)",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29073,
+    "name": "Blood Moon helm (broken)",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 29840,
+    "name": "Eclipse Moon chestplate",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29841,
+    "name": "Eclipse Moon tassets",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29842,
+    "name": "Eclipse Moon helm",
+    "family": "Eclipse Moon",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 29843,
+    "name": "Blue Moon chestplate",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29844,
+    "name": "Blue Moon tassets",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 29845,
+    "name": "Blue Moon helm",
+    "family": "Blue Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29846,
+    "name": "Blood Moon chestplate",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29847,
+    "name": "Blood Moon tassets",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 29848,
+    "name": "Blood Moon helm",
+    "family": "Blood Moon",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 30302,
+    "name": "Torva full helm",
+    "family": "Torva",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 30303,
+    "name": "Torva platebody",
+    "family": "Torva",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 30304,
+    "name": "Torva platelegs",
+    "family": "Torva",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 30750,
+    "name": "Oathplate helm",
+    "family": "Oathplate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 30753,
+    "name": "Oathplate chest",
+    "family": "Oathplate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 30756,
+    "name": "Oathplate legs",
+    "family": "Oathplate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 33023,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33025,
+    "name": "Crystal body (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33027,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33029,
+    "name": "Crystal legs (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33031,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33033,
+    "name": "Crystal helm (inactive)",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33166,
+    "name": "Crystal body",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33168,
+    "name": "Crystal legs",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33170,
+    "name": "Crystal helm",
+    "family": "Crystal",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 33190,
+    "name": "Masori body (f)",
+    "family": "Masori",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 33192,
+    "name": "Masori chaps (f)",
+    "family": "Masori",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 33194,
+    "name": "Torva platelegs",
+    "family": "Torva",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 33196,
+    "name": "Virtus robe top",
+    "family": "Mage robes",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 33198,
+    "name": "Virtus robe bottom",
+    "family": "Mage robes",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 33462,
+    "name": "Oathplate helm",
+    "family": "Oathplate",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER"
+    ]
+  },
+  {
+    "id": 34609,
+    "name": "Karil's leatherskirt",
+    "family": "Barrows leather",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_LINING"
+    ]
+  },
+  {
+    "id": 34611,
+    "name": "Bandos chestplate",
+    "family": "Bandos and Armadyl",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 34615,
+    "name": "Black d'hide shield",
+    "family": "Dragonhide",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 34617,
+    "name": "Torva full helm",
+    "family": "Torva",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 34621,
+    "name": "Dragon boots",
+    "family": "Metal armour",
+    "materials": [
+      "KAWAII_GEAR_LAVENDER",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  }
+]

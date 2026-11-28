@@ -1,0 +1,58 @@
+{
+  "mode": "built-in image_gen",
+  "prompts": [
+    {
+      "file": "bestiary-mint-scales.png",
+      "detail": "small rounded overlapping dragon scales, pale jade and seafoam mint, clearly visible cream rims, restrained embossed tiny four-point star on occasional scales",
+      "prompt": "Use case: stylized-concept. Asset type: original seamless square 1024x1024 game surface albedo for a cute storybook Old School RuneScape overhaul. Flat front-on texture fills the entire image edge to edge: small rounded overlapping dragon scales, pale jade and seafoam mint, clearly visible cream rims, restrained embossed tiny four-point star on occasional scales. Painterly low-detail game art readable on small low-poly NPCs. Uniform diffuse illumination, no baked cast shadows, no perspective, no objects, no character, no borders, no writing, no watermark. Fully opaque, four edges tile seamlessly. NOT a rendered material sphere. Entire image is the material."
+    },
+    {
+      "file": "bestiary-lilac-hide.png",
+      "detail": "smooth soft creature hide, gentle dusky lilac and mauve, fine handpainted rounded pebble pores, pale crescent freckles and clearly visible highlights",
+      "prompt": "Use case: stylized-concept. Asset type: original seamless square 1024x1024 game surface albedo for a cute storybook Old School RuneScape overhaul. Flat front-on texture fills the entire image edge to edge: smooth soft creature hide, gentle dusky lilac and mauve, fine handpainted rounded pebble pores, pale crescent freckles and clearly visible highlights. Painterly low-detail game art readable on small low-poly NPCs. Uniform diffuse illumination, no baked cast shadows, no perspective, no objects, no character, no borders, no writing, no watermark. Fully opaque, four edges tile seamlessly. NOT a rendered material sphere. Entire image is the material."
+    },
+    {
+      "file": "bestiary-rose-shell.png",
+      "detail": "rounded overlapping chitin armor plates, dusty rose and peach, strong pale curved shell growth lines, smooth enamel appearance",
+      "prompt": "Use case: stylized-concept. Asset type: original seamless square 1024x1024 game surface albedo for a cute storybook Old School RuneScape overhaul. Flat front-on texture fills the entire image edge to edge: rounded overlapping chitin armor plates, dusty rose and peach, strong pale curved shell growth lines, smooth enamel appearance. Painterly low-detail game art readable on small low-poly NPCs. Uniform diffuse illumination, no baked cast shadows, no perspective, no objects, no character, no borders, no writing, no watermark. Fully opaque, four edges tile seamlessly. NOT a rendered material sphere. Entire image is the material."
+    },
+    {
+      "file": "rose-enamel-gear-v2.png",
+      "source": "rose-enamel-gear.png",
+      "prompt": "Edit this seamless game albedo texture. Preserve the tulip vines and four-point star motif and square edge-to-edge pattern. Make the highlights MUCH more legible on small game armor: broad ivory-white vines and flower interiors with fine deep mulberry edging, brighter cream stars, richer raspberry-rose enamel background, gently darker recessed areas. Strong value separation between motif and pink background. Cute elegant storybook metal, not neon. Fully opaque, seamless on all four edges. No text, borders, new objects, directional lighting or cast shadows."
+    },
+    {
+      "file": "raid-rose-masonry-v2.png",
+      "source": "raid-rose-masonry.png",
+      "prompt": "Edit this seamless game stone albedo. Preserve the staggered rounded rose masonry blocks, occasional carved ornaments, square framing and edge layout. Increase highlight visibility considerably: broad pale peach-ivory bevels along stone edges, stronger cream carved stars, deeper muted plum joints, varied rosy and mauve block faces. Readable broad highlights at small game scale, cute hand-painted storybook surface, no neon and no strong directional illumination. Fully opaque seamless texture, edge to edge, no border or text."
+    }
+  ],
+  "sources": [
+    {
+      "file": "bestiary-mint-scales.png",
+      "path": "art/hd/bestiary-mint-scales.png",
+      "destination": "art/hd/bestiary-mint-scales.png"
+    },
+    {
+      "file": "bestiary-lilac-hide.png",
+      "path": "art/hd/bestiary-lilac-hide.png",
+      "destination": "art/hd/bestiary-lilac-hide.png"
+    },
+    {
+      "file": "bestiary-rose-shell.png",
+      "path": "art/hd/bestiary-rose-shell.png",
+      "destination": "art/hd/bestiary-rose-shell.png"
+    },
+    {
+      "file": "rose-enamel-gear-v2.png",
+      "path": "art/hd/rose-enamel-gear-v2.png",
+      "destination": "art/hd/rose-enamel-gear-v2.png"
+    },
+    {
+      "file": "raid-rose-masonry-v2.png",
+      "path": "art/hd/raid-rose-masonry-v2.png",
+      "destination": "art/hd/raid-rose-masonry-v2.png"
+    }
+  ],
+  "pathBase": "repository root"
+}

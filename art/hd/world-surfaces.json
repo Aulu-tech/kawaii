@@ -1,0 +1,247 @@
+{
+  "version": "0.10.0-dev",
+  "description": "Explicit added world surface families. Material definitions are not a count of distinct redesigned objects.",
+  "families": [
+    {
+      "name": "Crate timber",
+      "asset": "storybook-crate-wood.png",
+      "materials": [
+        "CRATE",
+        "HD_CRATE"
+      ]
+    },
+    {
+      "name": "Cottage plaster",
+      "asset": "storybook-plaster.png",
+      "materials": [
+        "WATTLE_1"
+      ]
+    },
+    {
+      "name": "Braided rope",
+      "asset": "storybook-rope.png",
+      "materials": [
+        "ROPE"
+      ]
+    },
+    {
+      "name": "Mint roof tiles",
+      "asset": "storybook-mint-roof.png",
+      "materials": [
+        "ROOF_BRICK_TILE_GREEN"
+      ]
+    },
+    {
+      "name": "Rose roof tiles",
+      "asset": "rose-roof.png",
+      "materials": [
+        "ROOF_BRICK_TILE_DARK"
+      ]
+    },
+    {
+      "name": "Plum marble",
+      "asset": "storybook-plum-marble.png",
+      "materials": [
+        "MARBLE_DARK",
+        "MARBLE_4",
+        "MARBLE_4_LOW_CONTRAST"
+      ]
+    },
+    {
+      "name": "Cam Torum masonry",
+      "asset": "raid-crystal-masonry.png",
+      "materials": [
+        "BRICK_CAM_TORUM",
+        "BRICK_CAM_TORUM_2"
+      ]
+    },
+    {
+      "name": "Lotus sandstone",
+      "asset": "raid-lotus-masonry.png",
+      "materials": [
+        "SANDSTONE"
+      ]
+    },
+    {
+      "name": "Satin metal",
+      "asset": "storybook-metal.png",
+      "preserveBaseColors": true,
+      "materials": [
+        "METALLIC_1",
+        "METALLIC_2"
+      ]
+    },
+    {
+      "name": "Soft fur",
+      "asset": "storybook-fur.png",
+      "preserveBaseColors": true,
+      "materials": [
+        "FUR"
+      ]
+    },
+    {
+      "name": "Ember lava and magma",
+      "asset": "storybook-ember-lava.png",
+      "materials": [
+        "RED_LAVA",
+        "HD_LAVA_1",
+        "HD_LAVA_2",
+        "HD_MAGMA_1",
+        "HD_MAGMA_2"
+      ]
+    },
+    {
+      "name": "Willow canopy",
+      "asset": "storybook-willow.png",
+      "cutout": true,
+      "materials": [
+        "WILLOW_LEAVES"
+      ]
+    },
+    {
+      "name": "Maple canopy",
+      "asset": "storybook-maple.png",
+      "cutout": true,
+      "materials": [
+        "MAPLE_LEAVES",
+        "LEAFYTREE_AUTUMN01",
+        "LEAFYTREE_TILED_AUTUMN01",
+        "LEAFYTREE_AUTUMN02",
+        "LEAFYTREE_TILED_AUTUMN02"
+      ]
+    },
+    {
+      "name": "Autumn willow",
+      "asset": "storybook-autumn-leaves.png",
+      "cutout": true,
+      "materials": [
+        "AUTUMN_WILLOW_LEAVES"
+      ]
+    },
+    {
+      "name": "Winter willow and maple",
+      "asset": "storybook-winter-leaves.png",
+      "cutout": true,
+      "materials": [
+        "WINTER_WILLOW_LEAVES",
+        "WINTER_MAPLE_LEAVES"
+      ]
+    },
+    {
+      "name": "Moss clusters",
+      "asset": "storybook-moss.png",
+      "cutout": true,
+      "materials": [
+        "MOSS"
+      ]
+    },
+    {
+      "name": "Abyssal cells",
+      "asset": "storybook-abyssal-cells.png",
+      "materials": [
+        "ABYSSAL"
+      ]
+    },
+    {
+      "name": "Abyssal folds",
+      "asset": "storybook-abyssal-ripples.png",
+      "materials": [
+        "ABYSSAL_2"
+      ]
+    },
+    {
+      "name": "Silken dungeon floor",
+      "asset": "araxxor-silk-floor-v2.png",
+      "materials": [
+        "GROUND_WEB_1"
+      ]
+    },
+    {
+      "name": "Quiet dungeon silk variants",
+      "asset": "araxxor-silk-floor-v2.png",
+      "materials": [
+        "GROUND_WEB_2",
+        "GROUND_WEB_3"
+      ]
+    },
+    {
+      "name": "Stone-pine sprays",
+      "asset": "storybook-pine.png",
+      "cutout": true,
+      "materials": [
+        "LEAFY_STONEPINE01"
+      ]
+    },
+    {
+      "name": "Acacia sprays",
+      "asset": "storybook-acacia.png",
+      "cutout": true,
+      "materials": [
+        "LEAFY_ACACIA01"
+      ]
+    },
+    {
+      "name": "Darkwood canopy",
+      "asset": "storybook-darkwood.png",
+      "cutout": true,
+      "materials": [
+        "LEAFYTREE_DARKWOOD",
+        "LEAFYTREE_DARKWOOD_TILED"
+      ]
+    },
+    {
+      "name": "Wilted diseased foliage",
+      "asset": "storybook-diseased-leaves.png",
+      "cutout": true,
+      "materials": [
+        "LEAVES_DISEASED",
+        "LEAFY_JATOBA_DISEASED",
+        "LEAFY_JATOBA_DISEASED_TILED",
+        "LEAFY_CAMPHOR_DISEASED",
+        "LEAFY_CAMPHOR_DISEASED_TILED",
+        "LEAFY_IRONWOOD_DISEASED",
+        "LEAFY_IRONWOOD_DISEASED_TILED",
+        "LEAFY_ROSEWOOD_DISEASED",
+        "LEAFY_ROSEWOOD_DISEASED_TILED"
+      ]
+    },
+    {
+      "name": "Winter wilted foliage",
+      "asset": "storybook-winter-diseased.png",
+      "cutout": true,
+      "materials": [
+        "WINTER_LEAVES_DISEASED"
+      ]
+    },
+    {
+      "name": "Landscape painting",
+      "asset": "storybook-painting-landscape.png",
+      "materials": [
+        "PAINTING_LANDSCAPE"
+      ]
+    },
+    {
+      "name": "King portrait",
+      "asset": "storybook-painting-king.png",
+      "materials": [
+        "PAINTING_KING",
+        "WINTER_PAINTING_KING"
+      ]
+    },
+    {
+      "name": "Elf portrait",
+      "asset": "storybook-painting-elf.png",
+      "materials": [
+        "PAINTING_ELF",
+        "WINTER_PAINTING_ELF"
+      ]
+    },
+    {
+      "name": "Winter landscape painting",
+      "asset": "storybook-painting-winter.png",
+      "materials": [
+        "WINTER_PAINTING_LANDSCAPE"
+      ]
+    }
+  ]
+}

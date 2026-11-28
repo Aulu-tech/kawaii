@@ -1,0 +1,1072 @@
+[
+  {
+    "id": 1020,
+    "gameval": "PITRAT_SARIM_DEF",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1021,
+    "gameval": "PITRAT_SARIM_AGR",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1022,
+    "gameval": "PITRAT_SARIM_NEU",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1173,
+    "gameval": "CHICKEN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          6466,
+          6470,
+          6474
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1174,
+    "gameval": "CHICKEN_BROWN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          5662,
+          5786,
+          5910
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1262,
+    "gameval": "RAMUNSHEERED",
+    "family": "Ram",
+    "models": "[20292, 20295, 20294]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1263,
+    "gameval": "RAMUNSHEERED2",
+    "family": "Ram",
+    "models": "[20292, 20295, 20294]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1264,
+    "gameval": "RAMUNSHEERED3",
+    "family": "Ram",
+    "models": "[20292, 20295, 20294]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2492,
+    "gameval": "SOS_WAR_RAT",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          10417
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2513,
+    "gameval": "SOS_FAM_RAT",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          10417
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2693,
+    "gameval": "SHEEPUNSHEERED",
+    "family": "Sheep",
+    "models": "[20290, 20291]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2694,
+    "gameval": "SHEEPUNSHEEREDG",
+    "family": "Sheep",
+    "models": "[20290, 20291]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2695,
+    "gameval": "SHEEPUNSHEEREDW",
+    "family": "Sheep",
+    "models": "[20290, 20291]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2696,
+    "gameval": "SHEEPUNSHEERED2",
+    "family": "Sheep",
+    "models": "[20292, 20295, 20293]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2697,
+    "gameval": "SHEEPUNSHEERED2G",
+    "family": "Sheep",
+    "models": "[20292, 20295, 20293]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2698,
+    "gameval": "SHEEPUNSHEERED2W",
+    "family": "Sheep",
+    "models": "[20292, 20295, 20293]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2699,
+    "gameval": "SHEEPUNSHEERED3",
+    "family": "Sheep",
+    "models": "[20292, 20295, 20293]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2786,
+    "gameval": "SHEEPUNSHEERED3G",
+    "family": "Sheep",
+    "models": "[20292, 20295, 20293]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2787,
+    "gameval": "SHEEPUNSHEERED3W",
+    "family": "Sheep",
+    "models": "[20292, 20295, 20293]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2790,
+    "gameval": "COW",
+    "family": "Cow",
+    "models": "[23889]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          5186,
+          5190,
+          5198,
+          7442,
+          7566,
+          7690,
+          8070
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2791,
+    "gameval": "COW2",
+    "family": "Cow",
+    "models": "[23895]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          3226,
+          3346,
+          3350,
+          3470,
+          5186,
+          5190,
+          5198
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2792,
+    "gameval": "COW2_CALF",
+    "family": "Cow calf",
+    "models": "[23890]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          4397,
+          4517,
+          4521,
+          4634,
+          4641,
+          6457,
+          6461,
+          6466,
+          6474
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2793,
+    "gameval": "COW3",
+    "family": "Cow",
+    "models": "[23893]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          4267,
+          4391,
+          4510,
+          4515,
+          4634,
+          5186,
+          5190,
+          5198,
+          5206
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2794,
+    "gameval": "COW3_CALF",
+    "family": "Cow calf",
+    "models": "[23890]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          4397,
+          4517,
+          4521,
+          4634,
+          4641,
+          6457,
+          6461,
+          6466,
+          6474
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2795,
+    "gameval": "COW_BEEF",
+    "family": "Cow",
+    "models": "[23896]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          4397,
+          4517,
+          4521,
+          4634,
+          4641,
+          6457,
+          6461,
+          6466,
+          6474
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2801,
+    "gameval": "CALF",
+    "family": "Cow calf",
+    "models": "[23890]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          4397,
+          4517,
+          4521,
+          4634,
+          4641,
+          6457,
+          6461,
+          6466,
+          6474
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2804,
+    "gameval": "FARM_CHICKEN_BROWN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          6577,
+          6697,
+          6817
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2805,
+    "gameval": "FARM_CHICKEN_DARK_BROWN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          5660,
+          6932,
+          7056
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2806,
+    "gameval": "FARM_CHICKEN_TAN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          7481,
+          7485,
+          7601
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2854,
+    "gameval": "RAT",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2855,
+    "gameval": "RAT_INDOORS",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3316,
+    "gameval": "NEWBIECHICKEN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          6466,
+          6470,
+          6474
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3661,
+    "gameval": "MISC_CHICKEN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          6466,
+          6470,
+          6474
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3662,
+    "gameval": "MISC_CHICKEN_BROWN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          5660,
+          6932,
+          7056
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4593,
+    "gameval": "VC_PARTY_RAT",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4594,
+    "gameval": "VC_RAT",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4610,
+    "gameval": "PITRAT_VARROCK_DEF",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4611,
+    "gameval": "PITRAT_VARROCK_AGR",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4612,
+    "gameval": "PITRAT_VARROCK_NEU",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4613,
+    "gameval": "PITRAT_ARDOUGNE_DEF",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4614,
+    "gameval": "PITRAT_ARDOUGNE_AGR",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4615,
+    "gameval": "PITRAT_ARDOUGNE_NEU",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4616,
+    "gameval": "PITRAT_KELDAGRIM_DEF",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4617,
+    "gameval": "PITRAT_KELDAGRIM_AGR",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4618,
+    "gameval": "PITRAT_KELDAGRIM_NEU",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5726,
+    "gameval": "CASTLEWARS_SHEEP",
+    "family": "Sheep",
+    "models": "[20290, 20291]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5842,
+    "gameval": "FAIRY_COW",
+    "family": "Cow",
+    "models": "[23889]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          5186,
+          5190,
+          5198,
+          7442,
+          7566,
+          7690,
+          8070
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5843,
+    "gameval": "FAIRY_SHEEP",
+    "family": "Sheep",
+    "models": "[20290, 20291]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5844,
+    "gameval": "FAIRY_SHEEP2",
+    "family": "Sheep",
+    "models": "[20290, 20291]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_WOOL",
+        "uvScale": 0.65,
+        "colors": [
+          90,
+          99,
+          103,
+          115,
+          123
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6401,
+    "gameval": "NZONE_COW_NORMAL",
+    "family": "Cow",
+    "models": "[23889]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          5186,
+          5190,
+          5198,
+          7442,
+          7566,
+          7690,
+          8070
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8041,
+    "gameval": "MYTHS_GUILD_DOG",
+    "family": "Dog",
+    "models": "[28272]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          9540,
+          9548
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9488,
+    "gameval": "TUT2_CHICKEN",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          6466,
+          6470,
+          6474
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10494,
+    "gameval": "FARM_CHICKEN_BROWN_OUTDOORS",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          6577,
+          6697,
+          6817
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10495,
+    "gameval": "FARM_CHICKEN_DARK_BROWN_OUTDOORS",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          5660,
+          6932,
+          7056
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10496,
+    "gameval": "FARM_CHICKEN_TAN_OUTDOORS",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          7481,
+          7485,
+          7601
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10497,
+    "gameval": "FARM_CHICKEN_BROWN_INDOORS",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          6577,
+          6697,
+          6817
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10498,
+    "gameval": "FARM_CHICKEN_DARK_BROWN_INDOORS",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          5660,
+          6932,
+          7056
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10499,
+    "gameval": "FARM_CHICKEN_TAN_INDOORS",
+    "family": "Chicken",
+    "models": "[23905]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FEATHERS",
+        "uvScale": 0.4,
+        "colors": [
+          7481,
+          7485,
+          7601
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10682,
+    "gameval": "BIM_RAT",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13624,
+    "gameval": "RAT_LOWWANDER",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15109,
+    "gameval": "SAILING_BT_RAT",
+    "family": "Rat",
+    "models": "[9610]",
+    "surfaces": [
+      {
+        "material": "KAWAII_CREATURE_FUR",
+        "uvScale": 0.5,
+        "colors": [
+          8741
+        ]
+      }
+    ]
+  }
+]

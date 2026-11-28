@@ -1,0 +1,19 @@
+{
+  "mode": "Built-in image_gen",
+  "date": "2026-11-15",
+  "assets": [
+    {
+      "file": "raid-crystal-masonry.png",
+      "prompt": "Use case: stylized-concept. Asset type: seamless square game albedo texture for a cute storybook crystal cavern raid, Kawaii. Continuous surface of softly rounded broad limestone blocks, pale periwinkle and pearl with a few tiny inset mint crystal facets and restrained shallow petal carvings. Quiet low-contrast masonry suitable for both floors and walls on low-poly models. Flat orthographic surface only, no room, no perspective, no objects, no frame, no text, no glow, no cast shadows, no vignette. Even diffuse lighting, opaque edge-to-edge, seamless repeating on both axes, 1024x1024. Keep most blocks plain so characters and combat effects remain readable."
+    },
+    {
+      "file": "raid-rose-masonry.png",
+      "prompt": "Use case: stylized-concept. Asset type: seamless square game albedo texture for a cute storybook gothic raid palace, Kawaii. Broad softly beveled dusty mauve and rose-gray stone tiles, thin dark plum grout, very sparse tiny cream engraved diamond and petal ornaments in the stones. Elegant restrained cozy gothic masonry, medium-light muted values, low contrast details suitable for both walls and floors of low-poly models. Flat orthographic surface only, no room, no perspective, no objects, no frame, no text, no glow, no cast shadows, no vignette. Even diffuse lighting, opaque edge-to-edge, seamless repeating on both axes, 1024x1024. Keep most tiles plain for combat readability."
+    },
+    {
+      "file": "raid-lotus-masonry.png",
+      "prompt": "Use case: stylized-concept. Asset type: seamless square game albedo texture for a cute storybook ancient desert raid temple, Kawaii. Warm apricot cream sandstone ashlar blocks with softly rounded edges and a few restrained shallow lotus-petal carvings, tiny desaturated turquoise ceramic inlays and fine pale gold seams. Broad calm surfaces, low contrast, hand-painted storybook masonry suitable for both walls and floors of low-poly models. Flat orthographic surface only, no room, no perspective, no objects, no frame, no text or hieroglyphic writing, no glow, no cast shadows, no vignette. Even diffuse lighting, opaque edge-to-edge, seamless repeating on both axes, 1024x1024. Keep most stones plain for combat readability."
+    }
+  ],
+  "status": "Generated, inspected and copied into art/hd. Source tiles; in-game UV/seam review pending."
+}

@@ -1,0 +1,48 @@
+{
+  "mode": "Built-in image_gen",
+  "date": "2026-11-15",
+  "assets": [
+    {
+      "file": "storybook-willow.png",
+      "cutout": true,
+      "prompt": "Use case: stylized-concept. Production albedo texture for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 flat orthographic material tile. No scene, objects in perspective, text, lettering, border, cast shadows, vignette or gradient. Broad readable shapes, restrained brush texture, even diffuse illumination. Seamlessly wrap opposite edges in both axes. Slender drooping willow sprays with softly curved long narrow leaves, sage/mint leaves and delicate muted warm twigs. Continuous hanging canopy pattern, airy graceful strands occupying about 65 percent of tile. Real transparent alpha gaps occupying about 35 percent, including internal spaces between leaves and some gaps along every edge. No painted backdrop, no white/gray/black fill, no checkerboard. Leaf surfaces themselves fully opaque. Sparse tiny cream leaf highlights."
+    },
+    {
+      "file": "storybook-maple.png",
+      "cutout": true,
+      "prompt": "Use case: stylized-concept. Production albedo texture for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 flat orthographic material tile. No scene, objects in perspective, text, lettering, border, cast shadows, vignette or gradient. Broad readable shapes, restrained brush texture, even diffuse illumination. Seamlessly wrap opposite edges in both axes. Airy overlapping sprays of distinct rounded five-lobed maple leaves in warm dusty coral, apricot and subdued rose, small thin caramel twigs. Cute storybook autumn canopy occupying about 70 percent of tile, irregular natural leaf silhouettes. Real transparent alpha gaps occupying about 30 percent, including between leaves and along every edge. No painted backdrop, no white/gray/black fill, no checkerboard. Leaf surfaces fully opaque. No flowers."
+    },
+    {
+      "file": "storybook-moss.png",
+      "cutout": true,
+      "prompt": "Use case: stylized-concept. Production albedo texture for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 flat orthographic material tile. No scene, objects in perspective, text, lettering, border, cast shadows, vignette or gradient. Broad readable shapes, restrained brush texture, even diffuse illumination. Seamlessly wrap opposite edges in both axes. Small irregular islands and trailing clusters of velvety moss, rounded sage and mint cushions, occasional tiny clover-like moss fronds. Cluster coverage about 70 percent, cutout organic irregular edges with 30 percent actual transparent alpha gaps showing between clusters and along every tile edge. A texture for moss decals on walls. No stone or soil backdrop, no white/gray/black fill, no checkerboard. Moss fully opaque, low contrast soft painted tufts, no flowers."
+    },
+    {
+      "file": "storybook-crate-wood.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Production albedo texture for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 flat orthographic material tile. No scene, objects in perspective, text, lettering, border, cast shadows, vignette or gradient. Broad readable shapes, restrained brush texture, even diffuse illumination. Seamlessly wrap opposite edges in both axes. Opaque warm honey biscuit wood in six broad straight horizontal planks with thin caramel seams and softened edges. Quiet shallow flowing rounded woodgrain, very few small knots, lightly painted warm peach highlights. This is only the plain wood surface used by crates and wooden props: no X brace, no frame, no hardware, no label, no whole crate object. Fill every pixel with wood."
+    },
+    {
+      "file": "storybook-plaster.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Production albedo texture for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 flat orthographic material tile. No scene, objects in perspective, text, lettering, border, cast shadows, vignette or gradient. Broad readable shapes, restrained brush texture, even diffuse illumination. Seamlessly wrap opposite edges in both axes. Opaque warm ivory lime plaster with subtle oatmeal fibers and tiny broad blush/cream mottling. Handmade cozy cottage wall, smooth quiet surface with extremely restrained low-contrast organic trowel strokes, no cracks, no brickwork, no studs, no wall outlines. Fill every pixel with plaster. Low detail so it stays clean at small scale."
+    },
+    {
+      "file": "storybook-rope.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Production albedo texture for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 flat orthographic material tile. No scene, objects in perspective, text, lettering, border, cast shadows, vignette or gradient. Broad readable shapes, restrained brush texture, even diffuse illumination. Seamlessly wrap opposite edges in both axes. Opaque continuous rope-fiber surface for cylindrical low-poly rope UV mapping. Close dense parallel twisted ivory and warm biscuit strands running diagonally lower left to upper right, repeating evenly like a very fine braid with shallow caramel grooves. Flat material swatch filling every pixel, not an isolated rope object or rope coil. Minimal contrast, cozy soft cotton/hemp, no knots, no background."
+    },
+    {
+      "file": "storybook-mint-roof.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Production albedo texture for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 flat orthographic material tile. No scene, objects in perspective, text, lettering, border, cast shadows, vignette or gradient. Broad readable shapes, restrained brush texture, even diffuse illumination. Seamlessly wrap opposite edges in both axes. Opaque overlapping broad scalloped ceramic shingles, six staggered horizontal rows. Muted mint/sage ceramic with soft cream edges and calm darker teal seams. Rounded cozy cottage roof tiles, gentle painted variation, no glossy reflections. Fill every pixel with roofing material, no roof silhouette or building."
+    },
+    {
+      "file": "storybook-plum-marble.png",
+      "cutout": false,
+      "prompt": "Use case: stylized-concept. Production albedo texture for Kawaii, a cute hand-painted storybook RuneScape overhaul. One square 1024x1024 flat orthographic material tile. No scene, objects in perspective, text, lettering, border, cast shadows, vignette or gradient. Broad readable shapes, restrained brush texture, even diffuse illumination. Seamlessly wrap opposite edges in both axes. Opaque dusty plum and muted mauve-gray polished marble, medium-dark value throughout, very sparse fine wandering rose and cream veins. Elegant cozy storybook stone, low contrast, mostly broad calm unbroken surface. No tiles, no grout, no ornaments, no metallic flecks, no highlights or reflections. Fill every pixel with marble."
+    }
+  ],
+  "status": "Generated and visually inspected. Eight final assets copied to art/hd. Initial willow rejected for painted checkerboard; corrected using the edit below. In-game scale, seams and lighting review pending.",
+  "willowCorrection": "Edit this willow canopy texture. Preserve the leaves and twigs, their sage/mint storybook colors and positions. Completely remove the pale checkerboard/background between the leaves and replace it with REAL fully transparent alpha (alpha zero) across every gap. The checkerboard is unwanted painted pixels, not actual transparency. Make leaf and twig interiors fully opaque (alpha 255); smooth alpha is allowed only at silhouette edges. Deliver a PNG with genuinely transparent gaps; do not draw any checkerboard, white, gray or colored background. Do not flatten the PNG. Keep the square shape and edge-to-edge canopy composition."
+}

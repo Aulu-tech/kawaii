@@ -1,0 +1,167 @@
+[
+  {
+    "id": 20997,
+    "name": "Twisted bow",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 22324,
+    "name": "Ghrazi rapier",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22325,
+    "name": "Scythe of Vitur",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 22486,
+    "name": "Scythe of Vitur (uncharged)",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 22664,
+    "name": "Scythe of Vitur",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 22978,
+    "name": "Dragon hunter lance",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 23628,
+    "name": "Ghrazi rapier",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ROSE"
+    ]
+  },
+  {
+    "id": 25736,
+    "name": "Holy Scythe of Vitur",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 25738,
+    "name": "Holy Scythe of Vitur (uncharged)",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 25739,
+    "name": "Sanguine Scythe of Vitur",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 25741,
+    "name": "Sanguine Scythe of Vitur (uncharged)",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 26219,
+    "name": "Osmumten's fang",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  },
+  {
+    "id": 27246,
+    "name": "Osmumten's fang (or)",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD"
+    ]
+  },
+  {
+    "id": 27275,
+    "name": "Tumeken's shadow",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 27277,
+    "name": "Tumeken's shadow (uncharged)",
+    "materials": [
+      "KAWAII_GEAR_ARMOUR_LINING",
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_PEARL",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_MINT"
+    ]
+  },
+  {
+    "id": 33174,
+    "name": "Osmumten's fang",
+    "materials": [
+      "KAWAII_GEAR_ROSE",
+      "KAWAII_GEAR_ARMOUR_GOLD",
+      "KAWAII_GEAR_ICE",
+      "KAWAII_GEAR_ARMOUR_PEARL"
+    ]
+  }
+]
